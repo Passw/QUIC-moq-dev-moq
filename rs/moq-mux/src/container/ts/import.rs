@@ -76,10 +76,6 @@ pub struct Import<E: catalog::Catalog = ()> {
 	continuity: HashMap<Pid, Continuity>,
 	/// True once a PMT with at least one supported stream has been parsed.
 	initialized: bool,
-	/// Raw 90 kHz PTS of the first audio frame in the current consecutive run.
-	/// TS muxes audio in clumps separated by video, so the span of one run sizes
-	/// the audio catalog jitter (see [`AacStream::write`]). Reset on a video frame.
-	audio_burst: Option<u64>,
 
 	/// Whole-packet accumulator. Bytes are routed one TS packet at a time
 	/// (section-framed verbatim PIDs diverted, the rest fed to the reader); a
@@ -151,7 +147,6 @@ impl<E: catalog::Catalog> Import<E> {
 			pending: HashMap::new(),
 			continuity: HashMap::new(),
 			initialized: false,
-			audio_burst: None,
 			scratch: Vec::new(),
 			synced: false,
 			sections: HashMap::new(),
@@ -574,14 +569,9 @@ impl<E: catalog::Catalog> Import<E> {
 			return Ok(());
 		};
 
-		// A video PES arriving marks the end of any preceding audio run; audio is
-		// muxed into the gaps between video frames. Resetting here (on delivery)
-		// rather than only on the video flush avoids over-counting the startup run,
-		// since unbounded video PES don't flush until the next one starts.
 		let is_video = matches!(stream, Stream::H264 { .. } | Stream::H265 { .. } | Stream::Clock);
 		let is_clock = matches!(stream, Stream::Clock);
 		if is_video {
-			self.audio_burst = None;
 			// Advance the media clock here, not at flush: unbounded video only
 			// flushes on the next PES, so a SCTE-35 section arriving during this
 			// frame must be timestamped with this frame's PTS ("now"), not the
@@ -624,46 +614,15 @@ impl<E: catalog::Catalog> Import<E> {
 		Ok(())
 	}
 
-	/// Whether the PMT declared a video stream, whose frames close each audio run.
-	fn has_video(&self) -> bool {
-		self.streams
-			.values()
-			.any(|stream| matches!(stream, Stream::H264 { .. } | Stream::H265 { .. } | Stream::Clock))
-	}
-
 	fn flush(&mut self, pid: Pid) -> anyhow::Result<()> {
 		let Some(pending) = self.pending.remove(&pid) else {
 			return Ok(());
 		};
 
-		// Track the start of the current consecutive audio run (audio PTS since the
-		// last video frame), so the audio stream can size its jitter to the burst.
-		// Only AAC consumes the jitter hint, so only AAC anchors the run: a legacy
-		// audio stream opening it would re-anchor AAC's span on a foreign PTS,
-		// inflating the published jitter by the inter-PID PTS offset.
-		let is_video = matches!(
-			self.streams.get(&pid),
-			Some(Stream::H264 { .. } | Stream::H265 { .. } | Stream::Clock)
-		);
-		let run_start = if is_video {
-			self.audio_burst = None;
-			None
-		} else if matches!(self.streams.get(&pid), Some(Stream::Aac(_))) {
-			// Video is what separates one audio clump from the next. Without any, nothing would
-			// ever close the run and the span would climb until it reads as implausible, so each
-			// PES stands alone: it is still the whole burst the publisher hands over at once.
-			if !self.has_video() {
-				self.audio_burst = None;
-			}
-			pending.pts.map(|audio| *self.audio_burst.get_or_insert(audio))
-		} else {
-			None
-		};
-
 		let Some(stream) = self.streams.get_mut(&pid) else {
 			return Ok(());
 		};
-		stream.write(pending, run_start)?;
+		stream.write(pending)?;
 
 		// Record the decoded media track's PID + PMT descriptors (language, ...) once
 		// its lazily created track exists, so export can preserve them.
@@ -1381,7 +1340,7 @@ enum Stream<E: catalog::Catalog = ()> {
 }
 
 impl<E: catalog::Catalog> Stream<E> {
-	fn write(&mut self, pending: Pending, burst: Option<u64>) -> anyhow::Result<()> {
+	fn write(&mut self, pending: Pending) -> anyhow::Result<()> {
 		match self {
 			Stream::H264 { split, import, unwrap } => {
 				let reorder = reorder_delay(pending.pts, pending.dts);
@@ -1412,7 +1371,7 @@ impl<E: catalog::Catalog> Stream<E> {
 				}
 				Ok(())
 			}
-			Stream::Aac(stream) => stream.write(pending, burst),
+			Stream::Aac(stream) => stream.write(pending),
 			Stream::Opus(stream) => stream.write(pending),
 			Stream::Legacy(stream) => stream.write(pending),
 			Stream::Verbatim(stream) => stream.write(pending),
@@ -1770,7 +1729,7 @@ struct AacStream<E: CatalogExt = ()> {
 }
 
 impl<E: CatalogExt> AacStream<E> {
-	fn write(&mut self, pending: Pending, run_start: Option<u64>) -> anyhow::Result<()> {
+	fn write(&mut self, pending: Pending) -> anyhow::Result<()> {
 		let pes_base = unwrap_pts(&mut self.unwrap, pending.pts)?;
 
 		// Prepend the partial frame left by the previous PES, if any.
@@ -1792,8 +1751,6 @@ impl<E: CatalogExt> AacStream<E> {
 
 		// A single PES can carry several ADTS frames; split and feed each raw frame.
 		let mut offset = 0;
-		let mut index = 0u64;
-		let mut sample_rate = None;
 		// Earliest candidate passed over for declaring a frame longer than the buffer holds,
 		// carried only if nothing later in the buffer confirms.
 		let mut fallback = None;
@@ -1893,7 +1850,6 @@ impl<E: CatalogExt> AacStream<E> {
 					}
 				}
 			};
-			sample_rate = Some(header.sample_rate);
 
 			let import = match &mut self.import {
 				Some(import) => import,
@@ -1927,7 +1883,6 @@ impl<E: CatalogExt> AacStream<E> {
 			// Every ADTS frame is 1024 samples.
 			pts = advance_pts(pts, 1024, header.sample_rate)?;
 			offset = end;
-			index += 1;
 		}
 
 		// Keep any partial frame (cut mid-frame, or even mid-header) for the next PES,
@@ -1940,40 +1895,6 @@ impl<E: CatalogExt> AacStream<E> {
 			self.tail_pts = pts;
 		}
 
-		self.burst(run_start, pending.pts, index, sample_rate)
-	}
-
-	/// Report the TS audio burst to the estimator. MPEG-TS delivers audio in clumps (several ADTS
-	/// frames per PES, and runs of audio PES between video) rather than one frame at a time, and
-	/// the loop above cuts every one of those frames into its own group in a single pass. Without
-	/// the burst the catalog would advertise the 23 ms frame the estimator sees between writes, and
-	/// the player would under-buffer and stutter between bursts. The burst is the PTS span from the
-	/// start of the current audio run to this PES's last frame.
-	fn burst(
-		&mut self,
-		run_start: Option<u64>,
-		pes_pts: Option<u64>,
-		frames: u64,
-		sample_rate: Option<u32>,
-	) -> anyhow::Result<()> {
-		let (Some(start), Some(pts), Some(rate)) = (run_start, pes_pts, sample_rate) else {
-			return Ok(());
-		};
-		if frames == 0 {
-			return Ok(());
-		}
-
-		let frame = 1024 * 90_000 / rate as u64;
-		// Span from the run start through this PES's frames, plus one frame slack.
-		let span = pts.saturating_sub(start) + frames * frame;
-		// Ignore implausible spans (e.g. across a 33-bit PTS wrap).
-		if span > 90_000 * 4 {
-			return Ok(());
-		}
-
-		if let Some(import) = &mut self.import {
-			import.burst(Timestamp::from_scale(span, 90_000)?);
-		}
 		Ok(())
 	}
 
@@ -2003,7 +1924,7 @@ impl<E: CatalogExt> AacStream<E> {
 		// of it.
 		if !self.tail.is_empty() && self.import.is_some() {
 			self.resync.drain();
-			self.write(Pending::empty(), None)?;
+			self.write(Pending::empty())?;
 		}
 		// A partial frame at end of stream isn't emissible; drop it, but leave a trace for
 		// diagnosing truncated captures.
@@ -2158,8 +2079,7 @@ fn parse_opus_control_header(data: &[u8]) -> anyhow::Result<(usize, usize)> {
 /// One stream of legacy broadcast audio (MP2, AC-3, E-AC-3), carried verbatim:
 /// whole self-describing frames, split out of the PES by the codec's header
 /// parser. Like AAC, import creation is deferred until the first frame header
-/// (the config isn't in the PMT). No jitter hint: it only matters to browser
-/// players, which cannot decode these codecs.
+/// (the config isn't in the PMT).
 struct LegacyStream<E: CatalogExt = ()> {
 	descriptor: &'static legacy::Descriptor,
 	import: Option<legacy::Import<E>>,
@@ -3110,114 +3030,6 @@ mod test {
 		p.extend_from_slice(payload);
 		assert_eq!(p.len(), 188, "continuation packet must fill exactly one TS packet");
 		p
-	}
-
-	/// ffmpeg packs several ADTS frames into one PES, and the importer cuts every one of them into
-	/// its own group in a single synchronous pass. The catalog has to describe that burst, not the
-	/// 21 ms frame the estimator sees between writes, and a later bitrate refinement must not walk
-	/// it back to one frame.
-	#[test]
-	fn aac_jitter_is_the_pes_burst_not_one_frame() {
-		const AAC_PID: u16 = 0x0060;
-		// 1024 samples at 48 kHz, in 90 kHz ticks.
-		const FRAME: u64 = 1024 * 90_000 / 48_000;
-		const PER_PES: u64 = 7;
-
-		let mut broadcast = moq_net::broadcast::Info::new().produce();
-		let catalog = crate::catalog::Producer::new(&mut broadcast).unwrap();
-		let mut import = super::Import::new(broadcast, catalog.reserve());
-
-		let mut bytes = bytes::BytesMut::new();
-		bytes.extend_from_slice(&synth_pmt(&[(StreamType::AdtsAac, AAC_PID)], false));
-
-		// Ten PES of seven frames: well over a second of media, so the bitrate window closes and
-		// republishes the rendition at least once.
-		for pes in 0..10u64 {
-			let mut payload = Vec::new();
-			for frame in 0..PER_PES {
-				payload.extend_from_slice(&adts_frame(17, 0xA0 | frame as u8));
-			}
-			bytes.extend_from_slice(&audio_pes_packet(
-				AAC_PID,
-				pes as u8 & 0x0f,
-				pes * PER_PES * FRAME,
-				&payload,
-			));
-		}
-
-		import.decode(&bytes).unwrap();
-		import.finish().unwrap();
-
-		let snap = catalog.snapshot();
-		let aac = snap.audio.renditions.values().next().expect("an AAC rendition");
-		assert!(aac.bitrate.is_some(), "the bitrate window closed at least once");
-
-		let jitter = aac.jitter.expect("AAC publishes a jitter");
-		// One frame is ~21 ms; the burst is six or seven of them (the last frame of a PES waits
-		// for the next one to confirm it).
-		assert!(
-			jitter >= std::time::Duration::from_millis(120),
-			"jitter describes one frame, not the burst: {jitter:?}"
-		);
-		assert!(
-			jitter <= std::time::Duration::from_millis(160),
-			"jitter grew past one burst: {jitter:?}"
-		);
-	}
-
-	// MP2/AC-3 flush like any audio PES but don't consume the jitter hint; if one
-	// anchored the audio run, an AAC PID in the same TS would publish a jitter
-	// inflated by the inter-PID PTS offset.
-	#[test]
-	fn verbatim_audio_does_not_anchor_aac_jitter() {
-		const AAC_PID: u16 = 0x0060;
-		const MP2_PID: u16 = 0x0061;
-
-		let mut broadcast = moq_net::broadcast::Info::new().produce();
-		let catalog = crate::catalog::Producer::new(&mut broadcast).unwrap();
-		let mut import = super::Import::new(broadcast, catalog.reserve());
-
-		let mut bytes = bytes::BytesMut::new();
-		bytes.extend_from_slice(&synth_pmt(
-			&[(StreamType::AdtsAac, AAC_PID), (StreamType::Mpeg1Audio, MP2_PID)],
-			false,
-		));
-		// A whole MP2 frame (MPEG-1 Layer II, 32 kbps, 48 kHz, stereo = 96 bytes),
-		// 2 s ahead of the AAC PES that follows in the same audio run.
-		// Two frames, in their own PES: a frame is confirmed by the one after it, so a lone
-		// frame on a PID that never establishes sync is not published at all.
-		let mut mp2 = vec![0xFF, 0xFD, 0x14, 0x00];
-		mp2.resize(96, 0xAA);
-		bytes.extend_from_slice(&audio_pes_packet(MP2_PID, 0, 90_000, &mp2));
-		bytes.extend_from_slice(&audio_pes_packet(MP2_PID, 1, 92_160, &mp2));
-
-		// Two ADTS frames: a frame is confirmed by the one after it, so a lone frame is only
-		// published at end of stream, after the jitter accounting for its PES has run.
-		let mut aac = Vec::new();
-		for _ in 0..2 {
-			aac.extend_from_slice(&super::adts::write_header(2, 48_000, 2, 8).unwrap());
-			aac.extend_from_slice(&[0u8; 8]);
-		}
-		bytes.extend_from_slice(&audio_pes_packet(AAC_PID, 0, 270_000, &aac));
-
-		import.decode(&bytes).unwrap();
-		import.finish().unwrap();
-
-		let snap = catalog.snapshot();
-		assert_eq!(snap.audio.renditions.len(), 2, "AAC and MP2 renditions");
-		let aac_rendition = snap
-			.audio
-			.renditions
-			.values()
-			.find(|a| a.codec.to_string().starts_with("mp4a"))
-			.expect("AAC rendition");
-		let jitter = aac_rendition.jitter.expect("AAC publishes a jitter");
-		// Anchored on its own PES: one 1024-sample frame at 48 kHz (~21 ms).
-		// Anchored on the MP2 PES it would be ~2 s.
-		assert!(
-			jitter <= std::time::Duration::from_millis(100),
-			"AAC jitter anchored on a foreign PID: {jitter:?}"
-		);
 	}
 
 	/// Read every retained frame of the single audio rendition in `catalog`.
