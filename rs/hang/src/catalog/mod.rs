@@ -7,6 +7,7 @@
 mod audio;
 mod container;
 mod hex;
+mod millis;
 mod priority;
 mod root;
 mod timeline;
