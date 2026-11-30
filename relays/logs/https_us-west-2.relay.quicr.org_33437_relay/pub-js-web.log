@@ -1,0 +1,6 @@
+publishing smoke-js-web-4064-2355.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
+[page] negotiated protocol: moqt-18
+[page] subscribe_namespace written: requestId=0
+[page] announced: broadcast=metrics/us-west-2.relay.public active=true
+[page] publish ok: broadcast=smoke-js-web-4064-2355.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4064-2355.hang track=video
