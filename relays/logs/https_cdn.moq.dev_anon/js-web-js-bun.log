@@ -2,17 +2,34 @@ https://cdn.moq.dev/anon connected via WebTransport
 https://cdn.moq.dev/anon negotiated ALPN: moq-lite-06
 announced: prefix=
 connected version=moq-lite-06
+announced: broadcast=alluno/comms/a877a31a-34ee-47d5-9d77-76277d210974/3f957309-865b-4ec1-92e7-275d1959fc02/~smrf7366zjmy active=true
+announced: broadcast=alluno/host/a877a31a-34ee-47d5-9d77-76277d210974 active=true
 announced: broadcast=moq-radio/test/ibomb active=true
+announced: broadcast=moq-radio/test/ibomb/rock active=true
+announced: broadcast=moq-radio/test/ibomb/rock/dawnfall active=true
+announced: broadcast=moq-radio/test/ibomb/rock/ox-send active=true
+announced: broadcast=moq-radio/test/ibomb/video-game active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/block-tales active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/mostlymisinging-season-1 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/mostlymisinging-season-2 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/ch3-4 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/ch5 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/toby-fox-trevor-alan-gomes-deltarune-piano-collections-vol-1 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/toby-fox-trevor-alan-gomes-deltarune-piano-collections-vol-2 active=true
+announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/undertale active=true
+announced: broadcast=moq-radio/test/ibomb/vocaloid active=true
+announced: broadcast=moq-radio/test/ibomb/vocaloid/mirror-modulation active=true
 announced: broadcast=sp-blume-town-test active=true
 announce: prefix=
-announced: broadcast=smoke-js-web-4064-23512.hang active=true
-subscribe start: id=0 broadcast=smoke-js-web-4064-23512.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4064-23512.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4064-23512.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4064-23512.hang track=video
-received 6916 bytes from smoke-js-web-4064-23512.hang
-subscribe close: id=0 broadcast=smoke-js-web-4064-23512.hang track=catalog.json
-subscribe close: id=1 broadcast=smoke-js-web-4064-23512.hang track=video
+announced: broadcast=smoke-js-web-4303-6934.hang active=true
+subscribe start: id=0 broadcast=smoke-js-web-4303-6934.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4303-6934.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4303-6934.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4303-6934.hang track=video
+received 6755 bytes from smoke-js-web-4303-6934.hang
+subscribe close: id=0 broadcast=smoke-js-web-4303-6934.hang track=catalog.json
+subscribe close: id=1 broadcast=smoke-js-web-4303-6934.hang track=video
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
