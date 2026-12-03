@@ -1,10 +1,10 @@
-[2m2026-12-02T05:48:28.186554Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7873892876029956 [3mconfigured[0m[2m=[0mfalse
-[2m2026-12-02T05:48:28.195403Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-02T05:48:28.195423Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-02T05:48:28.205816Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
-[2m2026-12-02T05:48:28.206115Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-02T05:48:28.362113Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22
-[2m2026-12-02T05:48:28.362145Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
-[2m2026-12-02T05:48:28.443685Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m103001 [3mbroadcast[0m[2m=[0msmoke-rust-4303-9676.hang [3mtrack[0m[2m=[0mcatalog.json
-[2m2026-12-02T05:48:28.603259Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m103059 [3mbroadcast[0m[2m=[0msmoke-rust-4303-9676.hang [3mtrack[0m[2m=[0m0.avc3
-[2m2026-12-02T05:48:30.507646Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m103135 [3mbroadcast[0m[2m=[0msmoke-rust-4303-9676.hang [3mtrack[0m[2m=[0m0.avc3
+[2m2026-12-03T09:57:23.997896Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m8837184965586017 [3mconfigured[0m[2m=[0mfalse
+[2m2026-12-03T09:57:24.003403Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-03T09:57:24.003430Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-03T09:57:24.008738Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
+[2m2026-12-03T09:57:24.009578Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-03T09:57:24.192817Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22
+[2m2026-12-03T09:57:24.192849Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
+[2m2026-12-03T09:57:24.319201Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m118101 [3mbroadcast[0m[2m=[0msmoke-rust-4375-27460.hang [3mtrack[0m[2m=[0mcatalog.json
+[2m2026-12-03T09:57:24.461664Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m118159 [3mbroadcast[0m[2m=[0msmoke-rust-4375-27460.hang [3mtrack[0m[2m=[0m0.avc3
+[2m2026-12-03T09:57:26.373676Z[0m [32m INFO[0m [2mmoq_net::ietf::publisher[0m[2m:[0m subscribe started [3mid[0m[2m=[0m118259 [3mbroadcast[0m[2m=[0msmoke-rust-4375-27460.hang [3mtrack[0m[2m=[0m0.avc3

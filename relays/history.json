@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-02T05:54:01Z",
-    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/46816961622",
+    "generated": "2026-12-03T10:02:57Z",
+    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/47079999027",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
