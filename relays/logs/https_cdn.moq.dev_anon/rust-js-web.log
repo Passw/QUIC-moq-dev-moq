@@ -1,19 +1,15 @@
+[page] No available adapters.
+[page] [video] rendering with Canvas2D: no adapter
 [page] negotiated protocol: moq-lite-06
-[page] announced: prefix=
+[page] https://cdn.moq.dev:443 connected via WebTransport
+[page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-06
+[page] announced: prefix=smoke-rust-4573-31794.hang
 [page] announce: prefix=
-[page] announced: broadcast=moq-radio/test/my-music-dev active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/block-tales active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/deltarune active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/undertale active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/ut-dr active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/vg active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/vocaloid active=true
-[page] announced: broadcast=moq-radio/test/my-music-dev/tags/xenoblade active=true
-[page] announced: broadcast=smoke-rust-4211-19123.hang active=true
-[page] subscribe start: id=0 broadcast=smoke-rust-4211-19123.hang track=catalog.json
-[page] announced: broadcast=sp-blume-town-test active=true
-[page] subscribe ok: id=0 broadcast=smoke-rust-4211-19123.hang track=catalog.json
-[page] received catalog hang smoke-rust-4211-19123.hang {video: Object, audio: Object, archive: Object, clock: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4211-19123.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4211-19123.hang track=0.avc3
-decoded 24 frames from smoke-rust-4211-19123.hang (vite)
+[page] announced: broadcast=smoke-rust-4573-31794.hang active=true identity=154efc7989fdf3d6ec2bd544914c9fb1
+[page] subscribe start: id=0 broadcast=smoke-rust-4573-31794.hang track=catalog.json
+[page] subscribe ok: id=0 broadcast=smoke-rust-4573-31794.hang track=catalog.json
+[page] received catalog hang smoke-rust-4573-31794.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4573-31794.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4573-31794.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4573-31794.hang track=0.avc3
+decoded 28 frames from smoke-rust-4573-31794.hang (vite)
