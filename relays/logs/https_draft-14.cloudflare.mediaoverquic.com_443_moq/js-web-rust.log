@@ -1,9 +1,9 @@
-[2m2026-12-08T20:21:50.266203Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7774155385819247
-[2m2026-12-08T20:21:50.270275Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-08T20:21:50.270292Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-08T20:21:50.270481Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-08T20:21:50.270564Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-14.cloudflare.mediaoverquic.com
-[2m2026-12-08T20:21:50.270797Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m0a42dcf0ecfd2d62b45237946b24e581
-[2m2026-12-08T20:21:50.359186Z[0m [33m WARN[0m [2mmoq_net::client[0m[2m:[0m version negotiation failed; the server may accept none of the offered versions [3merr[0m[2m=[0mshort buffer [3moffered[0m[2m=[0m["moq-lite-07", "moq-lite-06", "moq-lite-05", "moq-lite-04", "moq-lite-03", "moq-lite-02", "moq-lite-01"]
-[2m2026-12-08T20:21:50.359288Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mshort buffer
+[2m2026-12-09T23:13:37.523242Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6215311579848671
+[2m2026-12-09T23:13:37.528748Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-09T23:13:37.528771Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-09T23:13:37.529042Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-09T23:13:37.529113Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mea3fd8f45c827a1e58f5a4881fdee9b6
+[2m2026-12-09T23:13:37.529135Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-14.cloudflare.mediaoverquic.com
+[2m2026-12-09T23:13:37.569476Z[0m [33m WARN[0m [2mmoq_net::client[0m[2m:[0m version negotiation failed; the server may accept none of the offered versions [3merr[0m[2m=[0mshort buffer [3moffered[0m[2m=[0m["moq-lite-07", "moq-lite-06", "moq-lite-05", "moq-lite-04", "moq-lite-03", "moq-lite-02", "moq-lite-01"]
+[2m2026-12-09T23:13:37.569582Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mshort buffer
 Error: short buffer
