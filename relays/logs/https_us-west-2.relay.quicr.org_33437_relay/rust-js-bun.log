@@ -3,19 +3,19 @@ https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 peer SETUP options: vars=[] bytes=[0xf1:22B]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4857-22039.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4857-22039.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4857-22039.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4857-22039.hang track=catalog.json
-joining fetch: id=4 group=10346
-subscribe start: id=6 broadcast=smoke-rust-4857-22039.hang track=0.avc3
-join head: group=10346 objects=1
-subscribe written: id=6 broadcast=smoke-rust-4857-22039.hang track=0.avc3
-subscribe ok: id=6 broadcast=smoke-rust-4857-22039.hang track=0.avc3
-joining fetch: id=8 group=63246
-received 6709 bytes from smoke-rust-4857-22039.hang
+announced: broadcast=smoke-rust-4556-26837.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4556-26837.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4556-26837.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4556-26837.hang track=catalog.json
+joining fetch: id=4 group=10344
+subscribe start: id=6 broadcast=smoke-rust-4556-26837.hang track=0.avc3
+join head: group=10344 objects=1
+subscribe written: id=6 broadcast=smoke-rust-4556-26837.hang track=0.avc3
+subscribe ok: id=6 broadcast=smoke-rust-4556-26837.hang track=0.avc3
+joining fetch: id=8 group=63196
+received 6709 bytes from smoke-rust-4556-26837.hang
 a gap in the head cannot be stitched, joining at the next whole group
-dropping a group with no head: alias=12466158315251546952 group=63246 start=317210
-subscribe error: id=2 broadcast=smoke-rust-4857-22039.hang track=catalog.json error=remote error: 0 (connection error: closed)
-subscribe error: id=6 broadcast=smoke-rust-4857-22039.hang track=0.avc3 error=remote error: 0 (connection error: closed)
-announced: broadcast=smoke-rust-4857-22039.hang active=false
+dropping a group with no head: alias=6322850446282099526 group=63196 start=571471
+announced: broadcast=smoke-rust-4556-26837.hang active=false
+subscribe error: id=2 broadcast=smoke-rust-4556-26837.hang track=catalog.json error=remote error: 0 (connection error: closed)
+subscribe error: id=6 broadcast=smoke-rust-4556-26837.hang track=0.avc3 error=remote error: 0 (connection error: closed)
