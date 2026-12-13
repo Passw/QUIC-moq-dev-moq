@@ -1,28 +1,27 @@
 https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-peer SETUP options: vars=[0xa=100, 0x40b54=955654923315808887] bytes=[0x7:24B]
+peer SETUP options: vars=[0xa=100, 0x40b54=9008543405231217041, 0xa11c1c=15123006281037295922] bytes=[0x7:24B]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-5116-26126.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-5116-26126.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-5116-26126.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-5116-26126.hang track=catalog.json
-joining fetch: id=4 group=10430
-subscribe start: id=6 broadcast=smoke-rust-5116-26126.hang track=0.avc3
-join head: group=10430 objects=1
-subscribe written: id=6 broadcast=smoke-rust-5116-26126.hang track=0.avc3
-subscribe ok: id=6 broadcast=smoke-rust-5116-26126.hang track=0.avc3
-joining fetch: id=8 group=69202
-received 6709 bytes from smoke-rust-5116-26126.hang
-joining FETCH failed, joining at the next whole group: remote error: 386759528
-dropping a group with no head: alias=6 group=69202 start=344168
-subscribe error: id=6 broadcast=smoke-rust-5116-26126.hang track=0.avc3 error=remote error: 386759528
-subscribe error: id=2 broadcast=smoke-rust-5116-26126.hang track=catalog.json error=remote error: 386759528
-subscribe_namespace error: remote error: 386759528
-announced: broadcast=smoke-rust-5116-26126.hang active=false
-broadcast discovery failed; broadcasts resolve on request only. Stream: remote error: 386759528
+announced: broadcast=smoke-rust-4345-1589.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4345-1589.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4345-1589.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4345-1589.hang track=catalog.json
+joining fetch: id=4 group=10340
+subscribe start: id=6 broadcast=smoke-rust-4345-1589.hang track=0.avc3
+join head: group=10340 objects=1
+subscribe written: id=6 broadcast=smoke-rust-4345-1589.hang track=0.avc3
+subscribe ok: id=6 broadcast=smoke-rust-4345-1589.hang track=0.avc3
+joining fetch: id=8 group=64028
+received 6709 bytes from smoke-rust-4345-1589.hang
+join head: group=64028 objects=285405
+subscribe error: id=6 broadcast=smoke-rust-4345-1589.hang track=0.avc3 error=remote error: 0
+subscribe error: id=2 broadcast=smoke-rust-4345-1589.hang track=catalog.json error=remote error: 0
+subscribe_namespace error: remote error: 0
+announced: broadcast=smoke-rust-4345-1589.hang active=false
+broadcast discovery failed; broadcasts resolve on request only. Stream: remote error: 0
  code: 0,
 
-      at fromTransport (/home/runner/work/QUIC-moq-dev-moq/QUIC-moq-dev-moq/test/smoke/clients/js-native/node_modules/@moq/net/error.js:468:16)
+      at fromTransport (/home/runner/work/QUIC-moq-dev-moq/QUIC-moq-dev-moq/test/smoke/clients/js-native/node_modules/@moq/net/error.js:478:12)
       at <anonymous> (/home/runner/work/QUIC-moq-dev-moq/QUIC-moq-dev-moq/test/smoke/clients/js-native/node_modules/@moq/net/stream.js:184:19)
 

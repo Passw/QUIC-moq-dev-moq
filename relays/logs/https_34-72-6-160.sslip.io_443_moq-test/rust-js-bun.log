@@ -1,14 +1,14 @@
 https://34-72-6-160.sslip.io:443 connected via WebTransport
 https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-rust-5116-29385.hang
-announced: broadcast=smoke-rust-5116-29385.hang active=true identity=8e9035b78cf6596f889fbca0607a357b
-subscribe start: id=0 broadcast=smoke-rust-5116-29385.hang track=catalog.json
+announced: prefix=smoke-rust-4345-12796.hang
+announced: broadcast=smoke-rust-4345-12796.hang active=true identity=bbeab3e639b100139f971bf51353f20a
+subscribe start: id=0 broadcast=smoke-rust-4345-12796.hang track=catalog.json
 announce: prefix=
-subscribe ok: id=0 broadcast=smoke-rust-5116-29385.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-rust-5116-29385.hang track=0.avc3
-subscribe ok: id=1 broadcast=smoke-rust-5116-29385.hang track=0.avc3
-received 6709 bytes from smoke-rust-5116-29385.hang
+subscribe ok: id=0 broadcast=smoke-rust-4345-12796.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-rust-4345-12796.hang track=0.avc3
+subscribe ok: id=1 broadcast=smoke-rust-4345-12796.hang track=0.avc3
+received 6709 bytes from smoke-rust-4345-12796.hang
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -42,5 +42,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=1 broadcast=smoke-rust-5116-29385.hang track=0.avc3 error=remote error: 0 (connection error: closed)
-subscribe error: id=0 broadcast=smoke-rust-5116-29385.hang track=catalog.json error=remote error: 0 (connection error: closed)
+subscribe error: id=1 broadcast=smoke-rust-4345-12796.hang track=0.avc3 error=remote error: 0 (connection error: closed)
+subscribe error: id=0 broadcast=smoke-rust-4345-12796.hang track=catalog.json error=remote error: 0 (connection error: closed)
