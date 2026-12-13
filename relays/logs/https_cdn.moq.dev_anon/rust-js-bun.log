@@ -1,46 +1,22 @@
 https://cdn.moq.dev:443 connected via WebTransport
-https://cdn.moq.dev:443 negotiated ALPN: moq-lite-06
-connected version=moq-lite-06
-announced: prefix=smoke-rust-4556-4683.hang
-announce: prefix=
-announced: broadcast=smoke-rust-4556-4683.hang active=true identity=99c99b754c78626d55a6f45c38b54f0b
-subscribe start: id=0 broadcast=smoke-rust-4556-4683.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-rust-4556-4683.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-rust-4556-4683.hang track=0.avc3
-subscribe ok: id=1 broadcast=smoke-rust-4556-4683.hang track=0.avc3
-received 6709 bytes from smoke-rust-4556-4683.hang
-broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
-  source: "session",
-  streamErrorCode: null,
-  code: 0,
-  name: "WebTransportError",
-  message: "connection error: closed",
-  INDEX_SIZE_ERR: 1,
-  DOMSTRING_SIZE_ERR: 2,
-  HIERARCHY_REQUEST_ERR: 3,
-  WRONG_DOCUMENT_ERR: 4,
-  INVALID_CHARACTER_ERR: 5,
-  NO_DATA_ALLOWED_ERR: 6,
-  NO_MODIFICATION_ALLOWED_ERR: 7,
-  NOT_FOUND_ERR: 8,
-  NOT_SUPPORTED_ERR: 9,
-  INUSE_ATTRIBUTE_ERR: 10,
-  INVALID_STATE_ERR: 11,
-  SYNTAX_ERR: 12,
-  INVALID_MODIFICATION_ERR: 13,
-  NAMESPACE_ERR: 14,
-  INVALID_ACCESS_ERR: 15,
-  VALIDATION_ERR: 16,
-  TYPE_MISMATCH_ERR: 17,
-  SECURITY_ERR: 18,
-  NETWORK_ERR: 19,
-  ABORT_ERR: 20,
-  URL_MISMATCH_ERR: 21,
-  QUOTA_EXCEEDED_ERR: 22,
-  TIMEOUT_ERR: 23,
-  INVALID_NODE_TYPE_ERR: 24,
-  DATA_CLONE_ERR: 25,
-  toString: [Function: toString],
-}
-subscribe error: id=1 broadcast=smoke-rust-4556-4683.hang track=0.avc3 error=remote error: 0 (connection error: closed)
-subscribe error: id=0 broadcast=smoke-rust-4556-4683.hang track=catalog.json error=remote error: 0 (connection error: closed)
+https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
+connected version=moq-lite-07
+announced: remove= add=smoke-rust-5116-25154.hang
+announced: broadcast=smoke-rust-5116-25154.hang start identity=e5b3425341f0cd1631885721c1b8f1dd
+subscribe start: id=0 broadcast=smoke-rust-5116-25154.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-rust-5116-25154.hang track=catalog.json
+announced: broadcast=smoke-rust-5116-25154.hang/.pro/catalog.hang start identity=d4a694600e108cf5d2f28d7b0bceee49
+announced: broadcast=smoke-rust-5116-25154.hang start identity=d549c39254a339323475ce8aa6cef364
+subscribe start: id=1 broadcast=smoke-rust-5116-25154.hang track=0.avc3
+announced: broadcast=smoke-rust-5116-25154.hang start identity=b568e0d0d5b9f3e0dd17963f433cd42b
+announced: broadcast=smoke-rust-5116-25154.hang update identity=d549c39254a339323475ce8aa6cef364
+announced: broadcast=smoke-rust-5116-25154.hang update identity=b568e0d0d5b9f3e0dd17963f433cd42b
+announced: broadcast=smoke-rust-5116-25154.hang/.pro/catalog.hang start identity=c030fac18961d59c56d9c606adf5a8d9
+announced: broadcast=smoke-rust-5116-25154.hang/.pro/catalog.hang start identity=c5f3f783fef003ab31157c9f1d723337
+announced: broadcast=smoke-rust-5116-25154.hang/.pro/catalog.hang update identity=c030fac18961d59c56d9c606adf5a8d9
+subscribe ok: id=1 broadcast=smoke-rust-5116-25154.hang track=0.avc3
+announced: broadcast=smoke-rust-5116-25154.hang/.pro/catalog.hang update identity=c5f3f783fef003ab31157c9f1d723337
+received 6709 bytes from smoke-rust-5116-25154.hang
+announced: broadcast=smoke-rust-5116-25154.hang start identity=a8ff5cc6e132f8ae1294f05045ba18a6
+subscribe error: id=1 broadcast=smoke-rust-5116-25154.hang track=0.avc3 error=remote error: 0 (connection error: closed)
+subscribe error: id=0 broadcast=smoke-rust-5116-25154.hang track=catalog.json error=remote error: 0 (connection error: closed)

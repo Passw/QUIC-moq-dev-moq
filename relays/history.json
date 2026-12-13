@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-12T01:32:29Z",
-    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/48911020664",
+    "generated": "2026-12-13T00:21:18Z",
+    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/49041635799",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -54,7 +54,7 @@
       "moqt://cdn.moq.dev:443/anon": {
         "ok": true,
         "versions": [
-          "moq-lite-06"
+          "moq-lite-07"
         ],
         "passed": 1,
         "total": 1
@@ -71,7 +71,8 @@
       "wss://cdn.moq.dev/anon": {
         "ok": true,
         "versions": [
-          "moq-lite-06"
+          "moq-lite-06",
+          "moq-lite-07"
         ],
         "passed": 1,
         "total": 1
@@ -97,11 +98,11 @@
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
