@@ -5,17 +5,17 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4345-15621.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4345-15621.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4345-15621.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4345-15621.hang track=catalog.json
-[page] joining fetch: id=4 group=10332
-[page] received catalog hang smoke-rust-4345-15621.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4345-15621.hang track=0.avc3
-[page] join head: group=10332 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4345-15621.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4345-15621.hang track=0.avc3
-[page] joining fetch: id=8 group=61311
+[page] announced: broadcast=smoke-rust-4516-1545.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4516-1545.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4516-1545.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4516-1545.hang track=catalog.json
+[page] joining fetch: id=4 group=10351
+[page] received catalog hang smoke-rust-4516-1545.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4516-1545.hang track=0.avc3
+[page] join head: group=10351 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4516-1545.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4516-1545.hang track=0.avc3
+[page] joining fetch: id=8 group=1014947
 [page] a gap in the head cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=10857316633488265471 group=61311 start=600547
-decoded 1 frames from smoke-rust-4345-15621.hang (vite)
+[page] dropping a group with no head: alias=9697809883471131103 group=1014947 start=95062
+decoded 1 frames from smoke-rust-4516-1545.hang (vite)
