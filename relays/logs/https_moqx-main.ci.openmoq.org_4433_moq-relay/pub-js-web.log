@@ -1,18 +1,18 @@
-publishing smoke-js-web-4576-9285.hang (fake camera, vite) to https://moqx-main.ci.openmoq.org:4433/moq-relay
+publishing smoke-js-web-4297-21056.hang (fake camera, vite) to https://moqx-main.ci.openmoq.org:4433/moq-relay
 [page] negotiated protocol: moqt-18
 [page] https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 [page] https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-[page] peer SETUP options: vars=[0xa=100, 0x40b54=10921374866146044756, 0xa11c1c=3005548730350786711] bytes=[0x7:24B]
+[page] peer SETUP options: vars=[0xa=100, 0x40b54=12531732705587081548, 0xa11c1c=9985099628640947968] bytes=[0x7:24B]
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] publish ok: broadcast=smoke-js-web-4576-9285.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4576-9285.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4576-9285.hang track=audio
-[page] publish done: broadcast=smoke-js-web-4576-9285.hang track=audio
-[page] publish done: broadcast=smoke-js-web-4576-9285.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4297-21056.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4297-21056.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4297-21056.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4297-21056.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4297-21056.hang track=catalog.json
 [page] error processing bidi stream Stream: remote error: 1
-    at jt (http://localhost:37603/assets/index-B6CAeRlP.js:3:12085)
-    at http://localhost:37603/assets/index-B6CAeRlP.js:3:29951
-    at async #c (http://localhost:37603/assets/index-B6CAeRlP.js:3:29920)
-    at async Ur.done (http://localhost:37603/assets/index-B6CAeRlP.js:3:32456)
-    at async mi (http://localhost:37603/assets/connection-Byuc73JN.js:1:29971)
-    at async #f (http://localhost:37603/assets/connection-Byuc73JN.js:1:32053)
+    at rr (http://localhost:37133/assets/index-CWqGoFRi.js:3:12098)
+    at http://localhost:37133/assets/index-CWqGoFRi.js:3:29803
+    at async #c (http://localhost:37133/assets/index-CWqGoFRi.js:3:29772)
+    at async ss.done (http://localhost:37133/assets/index-CWqGoFRi.js:3:32308)
+    at async n0 (http://localhost:37133/assets/connection-CSNrz8Rk.js:1:29916)
+    at async #f (http://localhost:37133/assets/connection-CSNrz8Rk.js:1:31998)

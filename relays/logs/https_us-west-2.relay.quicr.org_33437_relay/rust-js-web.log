@@ -5,17 +5,17 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4576-13029.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4576-13029.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4576-13029.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4576-13029.hang track=catalog.json
-[page] joining fetch: id=4 group=10347
-[page] received catalog hang smoke-rust-4576-13029.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4576-13029.hang track=0.avc3
-[page] join head: group=10347 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4576-13029.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4576-13029.hang track=0.avc3
-[page] joining fetch: id=8 group=63130
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31260
-[page] the head answered group 1015796, not 63130, joining at the next whole group
-decoded 2 frames from smoke-rust-4576-13029.hang (vite)
+[page] announced: broadcast=smoke-rust-4297-20302.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4297-20302.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4297-20302.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4297-20302.hang track=catalog.json
+[page] joining fetch: id=4 group=10342
+[page] received catalog hang smoke-rust-4297-20302.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4297-20302.hang track=0.avc3
+[page] join head: group=10342 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4297-20302.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4297-20302.hang track=0.avc3
+[page] joining fetch: id=8 group=65793
+[page] a gap in the head cannot be stitched, joining at the next whole group
+[page] dropping a group with no head: alias=6131062455863741021 group=65793 start=695124
+decoded 1 frames from smoke-rust-4297-20302.hang (vite)

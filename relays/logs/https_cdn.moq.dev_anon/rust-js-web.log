@@ -3,15 +3,15 @@
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-[page] announced: remove= add=smoke-rust-4576-17215.hang
-[page] announced: broadcast=smoke-rust-4576-17215.hang start identity=3d1b08523ee8d523f17463f20dc1e486
-[page] subscribe start: id=0 broadcast=smoke-rust-4576-17215.hang track=catalog.json
-[page] announced: broadcast=smoke-rust-4576-17215.hang/.pro/catalog.hang start identity=2119d156ee07d8f0b60b39deb6306eef
-[page] subscribe ok: id=0 broadcast=smoke-rust-4576-17215.hang track=catalog.json
-[page] received catalog hang smoke-rust-4576-17215.hang {video: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4576-17215.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4576-17215.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4576-17215.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4576-17215.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4576-17215.hang track=0.avc3
-decoded 24 frames from smoke-rust-4576-17215.hang (vite)
+[page] announced: remove= add=smoke-rust-4297-23809.hang
+[page] announced: broadcast=smoke-rust-4297-23809.hang start identity=09481a72d905820cdc61267d5fe22ebd
+[page] subscribe start: id=0 broadcast=smoke-rust-4297-23809.hang track=catalog.json
+[page] announced: broadcast=smoke-rust-4297-23809.hang/.pro/catalog.hang start identity=3ee421b01beb4a271994b4ab95782d40
+[page] subscribe ok: id=0 broadcast=smoke-rust-4297-23809.hang track=catalog.json
+[page] received catalog hang smoke-rust-4297-23809.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
+decoded 27 frames from smoke-rust-4297-23809.hang (vite)

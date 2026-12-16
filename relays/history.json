@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-16T04:13:22Z",
-    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/49710301114",
+    "generated": "2026-12-16T19:12:22Z",
+    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/49874514740",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -100,7 +100,7 @@
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 4,
+        "passed": 5,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {

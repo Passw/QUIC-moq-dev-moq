@@ -1,24 +1,24 @@
 https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-peer SETUP options: vars=[0xa=100, 0x40b54=10921374866146044756, 0xa11c1c=7808795015502987950] bytes=[0x7:24B]
+peer SETUP options: vars=[0xa=100, 0x40b54=12531732705587081548, 0xa11c1c=6892823357882042881] bytes=[0x7:24B]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4576-12928.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4576-12928.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4576-12928.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4576-12928.hang track=catalog.json
-joining fetch: id=4 group=10415
-subscribe start: id=6 broadcast=smoke-rust-4576-12928.hang track=0.avc3
-join head: group=10415 objects=1
-subscribe written: id=6 broadcast=smoke-rust-4576-12928.hang track=0.avc3
-subscribe ok: id=6 broadcast=smoke-rust-4576-12928.hang track=0.avc3
-joining fetch: id=8 group=59376
-received 6709 bytes from smoke-rust-4576-12928.hang
-subscribe error: id=2 broadcast=smoke-rust-4576-12928.hang track=catalog.json error=remote error: 0
-dropping a group with no head: alias=6 group=59376 start=443850
-subscribe error: id=6 broadcast=smoke-rust-4576-12928.hang track=0.avc3 error=remote error: 0
+announced: broadcast=smoke-rust-4297-14970.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4297-14970.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4297-14970.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4297-14970.hang track=catalog.json
+joining fetch: id=4 group=10323
+subscribe start: id=6 broadcast=smoke-rust-4297-14970.hang track=0.avc3
+join head: group=10323 objects=1
+subscribe written: id=6 broadcast=smoke-rust-4297-14970.hang track=0.avc3
+subscribe ok: id=6 broadcast=smoke-rust-4297-14970.hang track=0.avc3
+joining fetch: id=8 group=64439
+received 6709 bytes from smoke-rust-4297-14970.hang
+join head: group=64439 objects=158319
+subscribe error: id=6 broadcast=smoke-rust-4297-14970.hang track=0.avc3 error=remote error: 0
+subscribe error: id=2 broadcast=smoke-rust-4297-14970.hang track=catalog.json error=remote error: 0
 subscribe_namespace error: remote error: 0
-announced: broadcast=smoke-rust-4576-12928.hang active=false
+announced: broadcast=smoke-rust-4297-14970.hang active=false
 broadcast discovery failed; broadcasts resolve on request only. Stream: remote error: 0
  code: 0,
 

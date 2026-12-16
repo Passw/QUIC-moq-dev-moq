@@ -3,16 +3,16 @@
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[0x6=16] bytes=[0x7:32B, 0xa11c1d:16B]
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=1504558325281592067] bytes=[0x7:42B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4576-2981.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4576-2981.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4576-2981.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4576-2981.hang track=catalog.json
-[page] received catalog hang smoke-rust-4576-2981.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4576-2981.hang track=0.avc3
-[page] join head: group=10330 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4576-2981.hang track=0.avc3
-[page] subscribe ok: id=4 broadcast=smoke-rust-4576-2981.hang track=0.avc3
-[page] join head: group=1014741 objects=410498
-decoded 18 frames from smoke-rust-4576-2981.hang (vite)
+[page] announced: broadcast=smoke-rust-4297-31766.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4297-31766.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4297-31766.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4297-31766.hang track=catalog.json
+[page] received catalog hang smoke-rust-4297-31766.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4297-31766.hang track=0.avc3
+[page] join head: group=10362 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4297-31766.hang track=0.avc3
+[page] subscribe ok: id=4 broadcast=smoke-rust-4297-31766.hang track=0.avc3
+[page] join head: group=1015090 objects=64613
+decoded 7 frames from smoke-rust-4297-31766.hang (vite)
