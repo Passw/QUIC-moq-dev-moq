@@ -195,8 +195,8 @@
       "classification": "ahead",
       "mode": "docker",
       "target": "moq-interop-relay:local",
-      "status": "pass",
-      "exit_code": 0,
+      "status": "fail",
+      "exit_code": 2,
       "negotiated_versions": [
         "draft-22"
       ]
@@ -471,5 +471,5 @@
     }
   ],
   "target_version": "draft-18",
-  "timestamp": "2026-12-15T04:50:20Z"
+  "timestamp": "2026-12-16T04:11:02Z"
 }
