@@ -1,10 +1,9 @@
-[2m2026-12-16T19:03:04.379818Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7146742663738270
-[2m2026-12-16T19:03:04.386008Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-16T19:03:04.386024Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-16T19:03:04.386322Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-16T19:03:04.389172Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0me0dded394328edccb3d11f539dd42bf5
-[2m2026-12-16T19:03:04.389277Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
-[2m2026-12-16T19:03:04.545323Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T19:03:04.545345Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T19:03:07.694599Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
-Error: Broken pipe (os error 32)
+[2m2026-12-17T15:04:47.347844Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m1177599710513360
+[2m2026-12-17T15:04:47.352833Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-17T15:04:47.352848Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-17T15:04:47.353013Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-17T15:04:47.353093Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m792ccbf9a012881bea6fb5f3272d5782
+[2m2026-12-17T15:04:47.355135Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
+[2m2026-12-17T15:04:47.497175Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-17T15:04:47.497215Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-17T15:05:17.343881Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation

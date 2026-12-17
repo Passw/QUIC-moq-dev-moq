@@ -3,18 +3,20 @@
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-[page] announced: remove= add=smoke-js-web-4297-570.hang
-[page] announced: broadcast=smoke-js-web-4297-570.hang start identity=f19bad805745fea6aff07b08da06375b
-[page] subscribe start: id=0 broadcast=smoke-js-web-4297-570.hang track=catalog.json
-[page] announced: broadcast=smoke-js-web-4297-570.hang/.pro/catalog.hang start identity=77b124fcdc56314b2b4490461e396a0c
-[page] subscribe ok: id=0 broadcast=smoke-js-web-4297-570.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4297-570.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-js-web-4297-570.hang track=audio
-[page] subscribe start: id=2 broadcast=smoke-js-web-4297-570.hang track=video
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4297-570.hang track=video
-[page] subscribe ok: id=1 broadcast=smoke-js-web-4297-570.hang track=audio
-[page] subscribe update: id=2 broadcast=smoke-js-web-4297-570.hang track=video
-[page] subscribe update: id=1 broadcast=smoke-js-web-4297-570.hang track=audio
-[page] subscribe update: id=2 broadcast=smoke-js-web-4297-570.hang track=video
-[page] subscribe update: id=2 broadcast=smoke-js-web-4297-570.hang track=video
-decoded 5 frames from smoke-js-web-4297-570.hang (vite)
+[page] announced: remove= add=smoke-js-web-4149-20472.hang
+[page] announced: broadcast=smoke-js-web-4149-20472.hang start identity=d6c6de3685f9e5ff1babe80309fb6288
+[page] subscribe start: id=0 broadcast=smoke-js-web-4149-20472.hang track=catalog.json
+[page] announced: broadcast=smoke-js-web-4149-20472.hang/.pro/catalog.hang start identity=f18c50b48c5b8488e33396ba0301d7fd
+[page] subscribe ok: id=0 broadcast=smoke-js-web-4149-20472.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4149-20472.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-js-web-4149-20472.hang track=audio
+[page] subscribe start: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+[page] subscribe ok: id=1 broadcast=smoke-js-web-4149-20472.hang track=audio
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+[page] subscribe update: id=1 broadcast=smoke-js-web-4149-20472.hang track=audio
+[page] subscribe update: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+[page] subscribe update: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+[page] subscribe update: id=1 broadcast=smoke-js-web-4149-20472.hang track=audio
+[page] subscribe update: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+[page] subscribe update: id=2 broadcast=smoke-js-web-4149-20472.hang track=video
+decoded 4 frames from smoke-js-web-4149-20472.hang (vite)

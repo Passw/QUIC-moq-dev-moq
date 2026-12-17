@@ -1,24 +1,12 @@
-publishing smoke-js-web-4297-16247.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
+publishing smoke-js-web-4149-22833.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
 [page] negotiated protocol: moqt-18
 [page] https://us-west-2.relay.quicr.org:33437 connected via WebTransport
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] publish ok: broadcast=smoke-js-web-4297-16247.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4297-16247.hang track=audio
-[page] publish ok: broadcast=smoke-js-web-4297-16247.hang track=video
-[page] publish done: broadcast=smoke-js-web-4297-16247.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4149-22833.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4149-22833.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4149-22833.hang track=video
+[page] publish done: broadcast=smoke-js-web-4149-22833.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4149-22833.hang track=catalog.json
 [page] error processing bidi stream NetworkError: The stream was aborted by the remote server
-    at e.write (http://localhost:45489/assets/index-CWqGoFRi.js:3:35693)
-    at nw (http://localhost:45489/assets/index-CWqGoFRi.js:3:321901)
-    at async #h (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:38367)
-    at async #m (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:36530)
-    at async e.serve (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:31598)
-    at async #m (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:109072)
-[page] error processing bidi stream NetworkError: The stream was aborted by the remote server
-    at e.write (http://localhost:45489/assets/index-CWqGoFRi.js:3:35693)
-    at nw (http://localhost:45489/assets/index-CWqGoFRi.js:3:321901)
-    at async #h (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:38367)
-    at async #m (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:36530)
-    at async e.serve (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:31598)
-    at async #m (http://localhost:45489/assets/connection-CSNrz8Rk.js:1:109072)

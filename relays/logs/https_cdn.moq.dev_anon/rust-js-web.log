@@ -3,15 +3,15 @@
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-[page] announced: remove= add=smoke-rust-4297-23809.hang
-[page] announced: broadcast=smoke-rust-4297-23809.hang start identity=09481a72d905820cdc61267d5fe22ebd
-[page] subscribe start: id=0 broadcast=smoke-rust-4297-23809.hang track=catalog.json
-[page] announced: broadcast=smoke-rust-4297-23809.hang/.pro/catalog.hang start identity=3ee421b01beb4a271994b4ab95782d40
-[page] subscribe ok: id=0 broadcast=smoke-rust-4297-23809.hang track=catalog.json
-[page] received catalog hang smoke-rust-4297-23809.hang {video: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4297-23809.hang track=0.avc3
-decoded 27 frames from smoke-rust-4297-23809.hang (vite)
+[page] announced: remove= add=smoke-rust-4149-775.hang
+[page] announced: broadcast=smoke-rust-4149-775.hang start identity=35e46a13d8067281ce3c5a3e5a5757f3
+[page] subscribe start: id=0 broadcast=smoke-rust-4149-775.hang track=catalog.json
+[page] announced: broadcast=smoke-rust-4149-775.hang/.pro/catalog.hang start identity=41c84b3233f09541f12c189cdf61713c
+[page] subscribe ok: id=0 broadcast=smoke-rust-4149-775.hang track=catalog.json
+[page] received catalog hang smoke-rust-4149-775.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4149-775.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4149-775.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4149-775.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4149-775.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4149-775.hang track=0.avc3
+decoded 18 frames from smoke-rust-4149-775.hang (vite)

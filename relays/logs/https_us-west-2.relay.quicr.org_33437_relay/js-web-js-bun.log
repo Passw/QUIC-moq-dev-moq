@@ -3,17 +3,19 @@ https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 peer SETUP options: vars=[] bytes=[0xf1:22B]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-js-web-4297-16247.hang active=true
-subscribe start: id=2 broadcast=smoke-js-web-4297-16247.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-js-web-4297-16247.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-js-web-4297-16247.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-js-web-4297-16247.hang track=video
-subscribe written: id=4 broadcast=smoke-js-web-4297-16247.hang track=video
-subscribe ok: id=4 broadcast=smoke-js-web-4297-16247.hang track=video
-received 7230 bytes from smoke-js-web-4297-16247.hang
-unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
+announced: broadcast=smoke-js-web-4149-22833.hang active=true
+subscribe start: id=2 broadcast=smoke-js-web-4149-22833.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-js-web-4149-22833.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-js-web-4149-22833.hang track=catalog.json
+subscribe start: id=4 broadcast=smoke-js-web-4149-22833.hang track=video
+subscribe written: id=4 broadcast=smoke-js-web-4149-22833.hang track=video
+subscribe ok: id=4 broadcast=smoke-js-web-4149-22833.hang track=video
+joining fetch: id=6 group=379700
+received 6059 bytes from smoke-js-web-4149-22833.hang
+a gap in the head cannot be stitched, joining at the next whole group
+unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 99800
 subscribe_namespace error: connection error: closed (source=session)
-announced: broadcast=smoke-js-web-4297-16247.hang active=false
+announced: broadcast=smoke-js-web-4149-22833.hang active=false
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -47,5 +49,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=2 broadcast=smoke-js-web-4297-16247.hang track=catalog.json error=remote error: 0 (connection error: closed)
-subscribe error: id=4 broadcast=smoke-js-web-4297-16247.hang track=video error=remote error: 0 (connection error: closed)
+subscribe error: id=4 broadcast=smoke-js-web-4149-22833.hang track=video error=remote error: 0 (connection error: closed)
+subscribe error: id=2 broadcast=smoke-js-web-4149-22833.hang track=catalog.json error=remote error: 0 (connection error: closed)

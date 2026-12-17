@@ -1,10 +1,12 @@
 [page] No available adapters.
 [page] [video] rendering with Canvas2D: no adapter
+[page] https://moqt.nokiaresearch.com:8443 WebTransport not open after 500ms; dialing a second
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
 [page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
 [page] connection failed, not retrying: Error: no transport connected: WebSocket is disabled for this relay; Opening handshake failed.
-    at http://localhost:38057/assets/index-CWqGoFRi.js:3:518705
-    at async oz (http://localhost:38057/assets/index-CWqGoFRi.js:3:518564)
-    at async az (http://localhost:38057/assets/index-CWqGoFRi.js:3:517153)
-    at async nz (http://localhost:38057/assets/index-CWqGoFRi.js:3:515631)
-    at async http://localhost:38057/assets/index-CWqGoFRi.js:3:617089
-decoded 0 frames from smoke-rust-4297-8808.hang (vite)
+    at http://localhost:38499/assets/index-CWqGoFRi.js:3:518705
+    at async oz (http://localhost:38499/assets/index-CWqGoFRi.js:3:518564)
+    at async az (http://localhost:38499/assets/index-CWqGoFRi.js:3:517153)
+    at async nz (http://localhost:38499/assets/index-CWqGoFRi.js:3:515631)
+    at async http://localhost:38499/assets/index-CWqGoFRi.js:3:617089
+decoded 0 frames from smoke-rust-4149-11783.hang (vite)
