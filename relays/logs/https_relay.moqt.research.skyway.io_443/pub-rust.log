@@ -1,13 +1,13 @@
-[2m2026-12-17T15:11:39.438597Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m499154564234766
-[2m2026-12-17T15:11:39.443292Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-17T15:11:39.443316Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-17T15:11:39.443481Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-17T15:11:39.443558Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m4f0a6e3011627977e23a83acff048ebd
-[2m2026-12-17T15:11:39.445118Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
-[2m2026-12-17T15:11:39.837774Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-17T15:11:39.837795Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-17T15:11:40.051517Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-17T15:11:46.436642Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m953.134ms [3mdeclared[0m[2m=[0m952.529ms
-[2m2026-12-17T15:11:48.102781Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-17T15:12:01.015424Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-17T15:12:10.228591Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-18T15:06:07.689743Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m2309909316929754
+[2m2026-12-18T15:06:07.693244Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-18T15:06:07.693265Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-18T15:06:07.697130Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-18T15:06:07.697227Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m2523b5d941e53c1d6c762327f1e9c047
+[2m2026-12-18T15:06:07.698831Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
+[2m2026-12-18T15:06:08.201417Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-18T15:06:08.201458Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-18T15:06:08.670390Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
+[2m2026-12-18T15:06:13.842517Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
+[2m2026-12-18T15:06:18.542770Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m1.000147s [3mdeclared[0m[2m=[0m952.557ms
+[2m2026-12-18T15:06:28.100361Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
+[2m2026-12-18T15:06:38.846625Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
