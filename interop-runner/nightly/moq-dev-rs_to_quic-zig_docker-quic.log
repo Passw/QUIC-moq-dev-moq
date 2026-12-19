@@ -4,11 +4,11 @@ Running interop tests...
   Relay:  ghcr.io/endel/quic-zig-moq-relay:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-rs-client:latest
   URL:    moqt://relay:4443
-time="2026-12-18T15:26:59Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-18T15:26:59Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-18T15:26:59Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-18T15:26:59Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-18T15:26:59Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-19T14:17:28Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-19T14:17:28Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-19T14:17:28Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-19T14:17:28Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-19T14:17:28Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-relay-1 Recreate 
  Container runner-upstream-relay-1 Recreated 
  Container runner-upstream-test-client-1 Recreate 
@@ -19,7 +19,7 @@ Attaching to relay-1, test-client-1
  Container runner-upstream-relay-1 Waiting 
 relay-1  | 
 relay-1  | === MoQ Relay (drafts 17, 18, 22; WebTransport + QUIC) ===
-relay-1  | Certificate SHA-256: ed5e24cea7f54dc242950337a01717e03a3ec6639161d0f2cc7115d155c82986
+relay-1  | Certificate SHA-256: 4efdcc954f5d398a558531fbde95b8206103e6e9323bbef3475770e533445214
 relay-1  | 
 relay-1  | Listening on https://0.0.0.0:4443
 relay-1  | Video demo: https://127.0.0.1:4443/moq_video.html
@@ -35,7 +35,7 @@ test-client-1  | 1..8
 relay-1        | [relay] client 0 connected (QUIC, moqt-22)
 test-client-1  | ok 1 - setup-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 41
+test-client-1  |   duration_ms: 24
 test-client-1  |   negotiated: moq-transport-22
 test-client-1  |   ...
 relay-1        | [relay] client 0 SETUP received
@@ -50,8 +50,8 @@ test-client-1  |   negotiated: moq-transport-22
 test-client-1  |   outcome: "namespace remained accepted"
 test-client-1  |   ...
 relay-1        | [relay] client 0 connected (QUIC, moqt-22)
-relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/interop/"
 relay-1        | [relay] client 0 SETUP received
+relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/interop/"
 relay-1        | [relay] client 1 gone
 relay-1        | [relay] namespace "moq-test/interop/" withdrawn by client 0
 test-client-1  | ok 3 - publish-namespace-done
@@ -62,11 +62,11 @@ test-client-1  |   outcome: "namespace withdrawn cleanly"
 test-client-1  |   ...
 relay-1        | [relay] client 1 connected (QUIC, moqt-22)
 relay-1        | [relay] client 1 SETUP received
-relay-1        | [relay] SUBSCRIBE_NAMESPACE client=1 prefix="moq-test/interop/subscribe-namespace-lifecycle/7-1797607626606480063/"
+relay-1        | [relay] SUBSCRIBE_NAMESPACE client=1 prefix="moq-test/interop/subscribe-namespace-lifecycle/7-1797689856003169859/"
 relay-1        | [relay] client 2 connected (QUIC, moqt-22)
 relay-1        | [relay] client 2 SETUP received
-relay-1        | [relay] PUBLISH_NAMESPACE client=2 ns="moq-test/interop/subscribe-namespace-lifecycle/7-1797607626606480063/"
-relay-1        | [relay] namespace "moq-test/interop/subscribe-namespace-lifecycle/7-1797607626606480063/" withdrawn by client 2
+relay-1        | [relay] PUBLISH_NAMESPACE client=2 ns="moq-test/interop/subscribe-namespace-lifecycle/7-1797689856003169859/"
+relay-1        | [relay] namespace "moq-test/interop/subscribe-namespace-lifecycle/7-1797689856003169859/" withdrawn by client 2
 test-client-1  | ok 4 - subscribe-namespace-lifecycle
 test-client-1  |   ---
 test-client-1  |   duration_ms: 28
@@ -89,20 +89,20 @@ relay-1        | [relay] SUBSCRIBE → publisher client 3 ns="moq-test/interop/"
 relay-1        | [relay] SUBSCRIBE_OK ← publisher client 3 alias=1
 test-client-1  | ok 6 - announce-subscribe
 test-client-1  |   ---
-test-client-1  |   duration_ms: 307
+test-client-1  |   duration_ms: 305
 test-client-1  |   negotiated: moq-transport-22
 test-client-1  |   outcome: "SUBSCRIBE_OK for moq-test/interop/test-track"
 test-client-1  |   ...
 test-client-1  | ok 7 - subscribe-before-announce # SKIP moq-net API requires namespace discovery before SUBSCRIBE
 relay-1        | [relay] client 1 connected (QUIC, moqt-22)
 relay-1        | [relay] client 1 SETUP received
-relay-1        | [relay] PUBLISH_NAMESPACE client=1 ns="moq-test/data-subgroup-basic/b70490fe7b699bb9bb383695a579de5c/"
+relay-1        | [relay] PUBLISH_NAMESPACE client=1 ns="moq-test/data-subgroup-basic/4ecf70d45eda65f8a30538fdfcf28de7/"
 relay-1        | [relay] client 2 connected (QUIC, moqt-22)
 relay-1        | [relay] client 2 SETUP received
-relay-1        | [relay] SUBSCRIBE_NAMESPACE client=2 prefix="moq-test/data-subgroup-basic/b70490fe7b699bb9bb383695a579de5c/"
+relay-1        | [relay] SUBSCRIBE_NAMESPACE client=2 prefix="moq-test/data-subgroup-basic/4ecf70d45eda65f8a30538fdfcf28de7/"
 relay-1        | [relay] → 1 NAMESPACE to client 2
-relay-1        | [relay] SUBSCRIBE client=2 ns="moq-test/data-subgroup-basic/b70490fe7b699bb9bb383695a579de5c/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
-relay-1        | [relay] SUBSCRIBE → publisher client 1 ns="moq-test/data-subgroup-basic/b70490fe7b699bb9bb383695a579de5c/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
+relay-1        | [relay] SUBSCRIBE client=2 ns="moq-test/data-subgroup-basic/4ecf70d45eda65f8a30538fdfcf28de7/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
+relay-1        | [relay] SUBSCRIBE → publisher client 1 ns="moq-test/data-subgroup-basic/4ecf70d45eda65f8a30538fdfcf28de7/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
 relay-1        | [relay] SUBSCRIBE_OK ← publisher client 1 alias=1
 relay-1        | [relay] stream from client 1 → 1 subs (group=0)
 relay-1        | [relay] stream from client 1 → 1 subs (group=1)
@@ -113,7 +113,7 @@ relay-1        | [relay] stream from client 1 → 1 subs (group=3)
 relay-1        | [relay] cached group 3 for track 1 (3 bytes)
 test-client-1  | ok 8 - data-subgroup-basic
 test-client-1  |   ---
-test-client-1  |   duration_ms: 47
+test-client-1  |   duration_ms: 49
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   negotiated: moq-transport-22
 test-client-1  |   outcome: "received all 15 objects, then the track ended"
@@ -122,13 +122,13 @@ relay-1        | [relay] client 0 gone
 relay-1        | [relay] client 3 gone
 [Ktest-client-1 exited with code 0
  Compose Stopping Aborting on container exit...
-relay-1        | [relay] client 1 gone
-relay-1        | [relay] PUBLISH_DONE → client 2 status=2 streams=4
-relay-1        | [relay] client 2 gone
  Container runner-upstream-test-client-1 Stopping 
  Container runner-upstream-test-client-1 Stopped 
  Container runner-upstream-relay-1 Stopping 
-relay-1        | [relay] draining: GOAWAY → 0 clients
+relay-1        | [relay] draining: GOAWAY → 2 clients
+relay-1        | [relay] client 1 gone
+relay-1        | [relay] PUBLISH_DONE → client 2 status=2 streams=4
+relay-1        | [relay] client 2 gone
  Container runner-upstream-relay-1 Stopped 
 [Krelay-1 exited with code 0
 
