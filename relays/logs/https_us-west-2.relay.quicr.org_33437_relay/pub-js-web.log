@@ -1,20 +1,18 @@
-publishing smoke-js-web-4239-15302.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
+publishing smoke-js-web-4039-1244.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
 [page] negotiated protocol: moqt-18
 [page] https://us-west-2.relay.quicr.org:33437 connected via WebTransport
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
-[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] publish ok: broadcast=smoke-js-web-4239-15302.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4239-15302.hang track=audio
-[page] publish ok: broadcast=smoke-js-web-4239-15302.hang track=video
-[page] publish done: broadcast=smoke-js-web-4239-15302.hang track=catalog.json
-[page] error processing bidi stream Stream: remote error: 0
-    at rr (http://localhost:37421/assets/index-CWqGoFRi.js:3:12098)
-    at http://localhost:37421/assets/index-CWqGoFRi.js:3:35718
-    at async e.write (http://localhost:37421/assets/index-CWqGoFRi.js:3:35679)
-    at async nw (http://localhost:37421/assets/index-CWqGoFRi.js:3:321893)
-    at async #h (http://localhost:37421/assets/connection-CSNrz8Rk.js:1:38367)
-    at async #m (http://localhost:37421/assets/connection-CSNrz8Rk.js:1:36530)
-    at async e.serve (http://localhost:37421/assets/connection-CSNrz8Rk.js:1:31598)
-    at async #m (http://localhost:37421/assets/connection-CSNrz8Rk.js:1:109072)
+[page] publish ok: broadcast=smoke-js-web-4039-1244.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4039-1244.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4039-1244.hang track=video
+[page] publish done: broadcast=smoke-js-web-4039-1244.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4039-1244.hang track=video
 [page] error processing bidi stream NetworkError: The stream was aborted by the remote server
+    at e.write (http://localhost:37399/assets/index-CWqGoFRi.js:3:35693)
+    at nw (http://localhost:37399/assets/index-CWqGoFRi.js:3:321901)
+    at async #h (http://localhost:37399/assets/connection-CSNrz8Rk.js:1:38367)
+    at async #m (http://localhost:37399/assets/connection-CSNrz8Rk.js:1:36530)
+    at async e.serve (http://localhost:37399/assets/connection-CSNrz8Rk.js:1:31598)
+    at async #m (http://localhost:37399/assets/connection-CSNrz8Rk.js:1:109072)
