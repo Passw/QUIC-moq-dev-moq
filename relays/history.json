@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-19T14:02:35Z",
-    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/50495316077",
+    "generated": "2026-12-20T14:34:46Z",
+    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/50634940774",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -20,11 +20,11 @@
         "total": 6
       },
       "https://lminiero.it:9000": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 5,
+        "passed": 6,
         "total": 6
       },
       "moqt://lminiero.it:9000": {
@@ -112,11 +112,11 @@
         "total": 1
       },
       "https://moq-ng.cloudflare.mediaoverquic.com:443": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 6,
         "total": 6
       },
       "https://relay.moqtail.dev": {
