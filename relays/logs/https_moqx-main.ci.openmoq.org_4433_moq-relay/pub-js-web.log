@@ -1,19 +1,19 @@
-publishing smoke-js-web-4237-22980.hang (fake camera, vite) to https://moqx-main.ci.openmoq.org:4433/moq-relay
+publishing smoke-js-web-4276-9442.hang (fake camera, vite) to https://moqx-main.ci.openmoq.org:4433/moq-relay
 [page] negotiated protocol: moqt-18
 [page] https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 [page] https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-[page] peer SETUP options: vars=[0xa=100, 0x40b54=13384120046151110287, 0xa11c1c=11116082536613418871] bytes=[0x7:24B]
+[page] peer SETUP options: vars=[0xa=100, 0x40b54=10578887584887574942, 0xa11c1c=733154905710961075] bytes=[0x7:24B]
 [page] audio encoder delay opus 48000 312 samples
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] publish ok: broadcast=smoke-js-web-4237-22980.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4237-22980.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4237-22980.hang track=audio
-[page] publish done: broadcast=smoke-js-web-4237-22980.hang track=catalog.json
-[page] publish done: broadcast=smoke-js-web-4237-22980.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4276-9442.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4276-9442.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4276-9442.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4276-9442.hang track=catalog.json
+[page] publish done: broadcast=smoke-js-web-4276-9442.hang track=audio
 [page] error processing bidi stream Stream: remote error: 1
-    at ar (http://localhost:41551/assets/index-Dfruelk2.js:3:12514)
-    at http://localhost:41551/assets/index-Dfruelk2.js:3:30642
-    at async #c (http://localhost:41551/assets/index-Dfruelk2.js:3:30611)
-    at async ps.done (http://localhost:41551/assets/index-Dfruelk2.js:3:33147)
-    at async lh (http://localhost:41551/assets/connection-DbWuP0Qg.js:1:39714)
-    at async #f (http://localhost:41551/assets/connection-DbWuP0Qg.js:1:41591)
+    at ar (http://localhost:43737/assets/index-Dfruelk2.js:3:12514)
+    at http://localhost:43737/assets/index-Dfruelk2.js:3:30642
+    at async #c (http://localhost:43737/assets/index-Dfruelk2.js:3:30611)
+    at async ps.done (http://localhost:43737/assets/index-Dfruelk2.js:3:33147)
+    at async lh (http://localhost:43737/assets/connection-DbWuP0Qg.js:1:39714)
+    at async #f (http://localhost:43737/assets/connection-DbWuP0Qg.js:1:41591)
