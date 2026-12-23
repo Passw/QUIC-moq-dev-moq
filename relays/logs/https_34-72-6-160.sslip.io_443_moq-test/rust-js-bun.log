@@ -1,14 +1,14 @@
 https://34-72-6-160.sslip.io:443 connected via WebTransport
 https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-rust-4276-18254.hang
+announced: prefix=smoke-rust-4229-1335.hang
 announce: prefix=
-announced: broadcast=smoke-rust-4276-18254.hang active=true identity=372262bd000b2a709f94e6306b057cf6
-subscribe start: id=0 broadcast=smoke-rust-4276-18254.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-rust-4276-18254.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-rust-4276-18254.hang track=0.avc3
-subscribe ok: id=1 broadcast=smoke-rust-4276-18254.hang track=0.avc3
-received 6709 bytes from smoke-rust-4276-18254.hang
+announced: broadcast=smoke-rust-4229-1335.hang active=true identity=3d0fb89a10ba14767eac1ff169079917
+subscribe start: id=0 broadcast=smoke-rust-4229-1335.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-rust-4229-1335.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-rust-4229-1335.hang track=0.avc3
+subscribe ok: id=1 broadcast=smoke-rust-4229-1335.hang track=0.avc3
+received 6709 bytes from smoke-rust-4229-1335.hang
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -42,8 +42,6 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=1 broadcast=smoke-rust-4276-18254.hang track=0.avc3 error=remote error: 0
-subscribe error: id=0 broadcast=smoke-rust-4276-18254.hang track=catalog.json error=remote error: 0
 probe stream error WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -77,3 +75,5 @@ probe stream error WebTransportError {
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
+subscribe error: id=0 broadcast=smoke-rust-4229-1335.hang track=catalog.json error=remote error: 0
+subscribe error: id=1 broadcast=smoke-rust-4229-1335.hang track=0.avc3 error=remote error: 0

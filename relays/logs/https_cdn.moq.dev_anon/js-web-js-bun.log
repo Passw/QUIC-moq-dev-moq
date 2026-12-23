@@ -1,12 +1,12 @@
 https://cdn.moq.dev:443 connected via WebTransport
 https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
 connected version=moq-lite-07
-announced: remove= add=smoke-js-web-4276-16140.hang
+announced: remove= add=smoke-js-web-4229-25591.hang
 announced: synced prefixId=0 sessionClaims=0
-subscribe start: id=0 broadcast=smoke-js-web-4276-16140.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4276-16140.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4276-16140.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4276-16140.hang track=video
-received 7838 bytes from smoke-js-web-4276-16140.hang
-subscribe error: id=1 broadcast=smoke-js-web-4276-16140.hang track=video error=remote error: 0
-subscribe error: id=0 broadcast=smoke-js-web-4276-16140.hang track=catalog.json error=remote error: 0
+subscribe start: id=0 broadcast=smoke-js-web-4229-25591.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4229-25591.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4229-25591.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4229-25591.hang track=video
+received 6059 bytes from smoke-js-web-4229-25591.hang
+subscribe error: id=1 broadcast=smoke-js-web-4229-25591.hang track=video error=remote error: 0
+subscribe error: id=0 broadcast=smoke-js-web-4229-25591.hang track=catalog.json error=remote error: 0

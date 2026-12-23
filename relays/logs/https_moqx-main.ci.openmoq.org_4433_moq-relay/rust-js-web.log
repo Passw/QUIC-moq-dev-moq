@@ -3,18 +3,17 @@
 [page] negotiated protocol: moqt-18
 [page] https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 [page] https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-[page] peer SETUP options: vars=[0xa=100, 0x40b54=10578887584887574942, 0xa11c1c=3677640859853765476] bytes=[0x7:24B]
+[page] peer SETUP options: vars=[0xa=100, 0x40b54=6482762353742116437, 0xa11c1c=11238047283456777157] bytes=[0x7:24B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4276-8521.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4276-8521.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4276-8521.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4276-8521.hang track=catalog.json
-[page] joining fetch: id=4 group=10332
-[page] received catalog hang smoke-rust-4276-8521.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4276-8521.hang track=0.avc3
-[page] join head: group=10332 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4276-8521.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4276-8521.hang track=0.avc3
-[page] joining fetch: id=8 group=1016356
-[page] join head: group=1016356 objects=1
-decoded 5 frames from smoke-rust-4276-8521.hang (vite)
+[page] announced: broadcast=smoke-rust-4229-12180.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4229-12180.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4229-12180.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4229-12180.hang track=catalog.json
+[page] joining fetch: id=4 group=10313
+[page] received catalog hang smoke-rust-4229-12180.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4229-12180.hang track=0.avc3
+[page] join head: group=10313 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4229-12180.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4229-12180.hang track=0.avc3
+[page] joining fetch: id=8 group=64019
+decoded 11 frames from smoke-rust-4229-12180.hang (vite)
