@@ -1,27 +1,27 @@
 https://moqx-main.ci.openmoq.org:4433 connected via WebTransport
 https://moqx-main.ci.openmoq.org:4433 negotiated ALPN: moqt-18
-peer SETUP options: vars=[0xa=100, 0x40b54=6482762353742116437, 0xa11c1c=9430124048423862175] bytes=[0x7:24B]
+peer SETUP options: vars=[0xa=100, 0x40b54=14152256943832141492, 0xa11c1c=9273294178700218425] bytes=[0x7:24B]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-js-web-4229-644.hang active=true
-subscribe start: id=2 broadcast=smoke-js-web-4229-644.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-js-web-4229-644.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-js-web-4229-644.hang track=catalog.json
-joining fetch: id=4 group=437
-subscribe start: id=6 broadcast=smoke-js-web-4229-644.hang track=video
-join head: group=437 objects=1
-subscribe written: id=6 broadcast=smoke-js-web-4229-644.hang track=video
-subscribe ok: id=6 broadcast=smoke-js-web-4229-644.hang track=video
-joining fetch: id=8 group=448500
-received 7036 bytes from smoke-js-web-4229-644.hang
-join head: group=448500 objects=300201
-subscribe error: id=2 broadcast=smoke-js-web-4229-644.hang track=catalog.json error=remote error: 0
+announced: broadcast=smoke-js-web-4040-29422.hang active=true
+subscribe start: id=2 broadcast=smoke-js-web-4040-29422.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-js-web-4040-29422.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-js-web-4040-29422.hang track=catalog.json
+joining fetch: id=4 group=543
+subscribe start: id=6 broadcast=smoke-js-web-4040-29422.hang track=video
+join head: group=543 objects=1
+subscribe written: id=6 broadcast=smoke-js-web-4040-29422.hang track=video
+subscribe ok: id=6 broadcast=smoke-js-web-4040-29422.hang track=video
+joining fetch: id=8 group=584500
+received 7036 bytes from smoke-js-web-4040-29422.hang
+join head: group=584500 objects=99101
+subscribe error: id=2 broadcast=smoke-js-web-4040-29422.hang track=catalog.json error=remote error: 0
 subscribe_namespace error: remote error: 0
-announced: broadcast=smoke-js-web-4229-644.hang active=false
+announced: broadcast=smoke-js-web-4040-29422.hang active=false
 broadcast discovery failed; broadcasts resolve on request only. Stream: remote error: 0
  code: 0,
 
       at fromTransport (/home/runner/work/QUIC-moq-dev-moq/QUIC-moq-dev-moq/test/smoke/clients/js-native/node_modules/@moq/net/error.js:501:12)
       at <anonymous> (/home/runner/work/QUIC-moq-dev-moq/QUIC-moq-dev-moq/test/smoke/clients/js-native/node_modules/@moq/net/stream.js:184:19)
 
-subscribe error: id=6 broadcast=smoke-js-web-4229-644.hang track=video error=remote error: 0
+subscribe error: id=6 broadcast=smoke-js-web-4040-29422.hang track=video error=remote error: 0

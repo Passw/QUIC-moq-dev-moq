@@ -1,16 +1,16 @@
-[2m2026-12-23T16:09:16.509408Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1646336819 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-23T16:09:16.509532Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6972819636983496
-[2m2026-12-23T16:09:16.511971Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-23T16:09:16.511988Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-23T16:09:16.513464Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mc35d0ddd775dcc5e049628f604972859
-[2m2026-12-23T16:09:16.514335Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://quichemoq.dev
-[2m2026-12-23T16:09:27.350167Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m999.717ms [3mdeclared[0m[2m=[0m952.725ms
-[2m2026-12-23T16:09:46.515178Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mconnect timed out after 30s
+[2m2026-12-24T15:42:22.754699Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675836211 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-24T15:42:22.754816Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7594084286548090
+[2m2026-12-24T15:42:22.765564Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-24T15:42:22.765580Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-24T15:42:22.769027Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m553f7404bae4b7a7c67e036f60b45bcf
+[2m2026-12-24T15:42:22.769367Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://quichemoq.dev
+[2m2026-12-24T15:42:29.751641Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m952.508ms [3mdeclared[0m[2m=[0m952.363ms
+[2m2026-12-24T15:42:52.770913Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mconnect timed out after 30s
 Error: connect timed out after 30s
-[vost#0:0/libx264 @ 0x55f9a1a37580] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/libx264 @ 0x56364ad0c580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/h264 @ 0x55f9a1a37180] Error muxing a packet
-[out#0/h264 @ 0x55f9a1a37180] Task finished with error code: -32 (Broken pipe)
-[out#0/h264 @ 0x55f9a1a37180] Terminating thread with return code -32 (Broken pipe)
-[out#0/h264 @ 0x55f9a1a37180] Error writing trailer: Broken pipe
-[out#0/h264 @ 0x55f9a1a37180] Error closing file: Broken pipe
+[out#0/h264 @ 0x56364ad0c180] Error muxing a packet
+[out#0/h264 @ 0x56364ad0c180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x56364ad0c180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x56364ad0c180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x56364ad0c180] Error closing file: Broken pipe

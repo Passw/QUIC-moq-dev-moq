@@ -3,18 +3,18 @@ https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-
 peer SETUP options: vars=[] bytes=[]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4229-3147.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4229-3147.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4229-3147.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4229-3147.hang track=catalog.json
-joining fetch: id=4 group=10330
-subscribe start: id=6 broadcast=smoke-rust-4229-3147.hang track=0.avc3
-join head: group=10330 objects=1
-subscribe written: id=6 broadcast=smoke-rust-4229-3147.hang track=0.avc3
-subscribe ok: id=6 broadcast=smoke-rust-4229-3147.hang track=0.avc3
-joining fetch: id=8 group=61470
-received 6709 bytes from smoke-rust-4229-3147.hang
-join head: group=61470 objects=190428
-announced: broadcast=smoke-rust-4229-3147.hang active=false
-subscribe error: id=6 broadcast=smoke-rust-4229-3147.hang track=0.avc3 error=remote error: 0
-subscribe error: id=2 broadcast=smoke-rust-4229-3147.hang track=catalog.json error=remote error: 0
+announced: broadcast=smoke-rust-4040-6706.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4040-6706.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4040-6706.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4040-6706.hang track=catalog.json
+joining fetch: id=4 group=10338
+subscribe start: id=6 broadcast=smoke-rust-4040-6706.hang track=0.avc3
+join head: group=10338 objects=1
+subscribe written: id=6 broadcast=smoke-rust-4040-6706.hang track=0.avc3
+subscribe ok: id=6 broadcast=smoke-rust-4040-6706.hang track=0.avc3
+joining fetch: id=8 group=64599
+received 6709 bytes from smoke-rust-4040-6706.hang
+join head: group=64599 objects=505608
+subscribe error: id=6 broadcast=smoke-rust-4040-6706.hang track=0.avc3 error=remote error: 0
+subscribe error: id=2 broadcast=smoke-rust-4040-6706.hang track=catalog.json error=remote error: 0
+announced: broadcast=smoke-rust-4040-6706.hang active=false
