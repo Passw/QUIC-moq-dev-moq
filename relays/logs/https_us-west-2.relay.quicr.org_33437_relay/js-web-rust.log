@@ -1,12 +1,13 @@
-[2m2026-12-24T15:38:25.744327Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675836211 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-24T15:38:25.744442Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m2904723572501273
-[2m2026-12-24T15:38:25.750735Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-24T15:38:25.750751Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-24T15:38:25.755116Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m7f5b6950e8b27d34540dfc299a29a8c7
-[2m2026-12-24T15:38:25.755266Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437
-[2m2026-12-24T15:38:25.986323Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-24T15:38:25.986362Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-24T15:38:29.553193Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m malformed track [3mgroup[0m[2m=[0m932400
-[2m2026-12-24T15:38:29.553386Z[0m [33m WARN[0m [2mmoq_mux::container::consumer[0m[2m:[0m track failed; ending the reader [3mtrack[0m[2m=[0m"video" [3merror[0m[2m=[0mMoq(MalformedTrack)
-[2m2026-12-24T15:38:29.553461Z[0m [33m WARN[0m [2mmoq_mux::container::fmp4::export[0m[2m:[0m rendition failed; the export keeps its other media [3mtrack[0m[2m=[0m"video" [3merr[0m[2m=[0mmoq: malformed track
-[2m2026-12-24T15:38:55.742286Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-25T15:53:47.817448Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939020 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-25T15:53:47.817608Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m8779441883753965
+[2m2026-12-25T15:53:47.822798Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-25T15:53:47.822824Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-25T15:53:47.823692Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m695fff0b604bc8de3602e7a0f8ed0c4a
+[2m2026-12-25T15:53:47.824392Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437
+[2m2026-12-25T15:53:48.068501Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-25T15:53:48.068543Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-25T15:53:50.003057Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m malformed track [3mgroup[0m[2m=[0m582300
+[2m2026-12-25T15:53:50.003143Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m malformed track [3mgroup[0m[2m=[0m982800
+[2m2026-12-25T15:53:50.003277Z[0m [33m WARN[0m [2mmoq_mux::container::consumer[0m[2m:[0m track failed; ending the reader [3mtrack[0m[2m=[0m"video" [3merror[0m[2m=[0mMoq(MalformedTrack)
+[2m2026-12-25T15:53:50.003334Z[0m [33m WARN[0m [2mmoq_mux::container::fmp4::export[0m[2m:[0m rendition failed; the export keeps its other media [3mtrack[0m[2m=[0m"video" [3merr[0m[2m=[0mmoq: malformed track
+[2m2026-12-25T15:54:17.812765Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation

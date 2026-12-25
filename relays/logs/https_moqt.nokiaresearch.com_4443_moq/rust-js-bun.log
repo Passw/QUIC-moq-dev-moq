@@ -3,17 +3,17 @@ https://moqt.nokiaresearch.com:4443 negotiated ALPN: moqt-22
 peer SETUP options: vars=[0x4=1048576, 0x6=64, 0x8=8, 0xa=16] bytes=[0x7:19B, 0x9:1B]
 connected version=moq-transport-22
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4040-28371.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4040-28371.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4040-28371.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4040-28371.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-rust-4040-28371.hang track=0.avc3
-join head: group=10325 objects=1
-subscribe written: id=4 broadcast=smoke-rust-4040-28371.hang track=0.avc3
-subscribe ok: id=4 broadcast=smoke-rust-4040-28371.hang track=0.avc3
-received 6709 bytes from smoke-rust-4040-28371.hang
+announced: broadcast=smoke-rust-4258-11669.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4258-11669.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4258-11669.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4258-11669.hang track=catalog.json
+subscribe start: id=4 broadcast=smoke-rust-4258-11669.hang track=0.avc3
+join head: group=10345 objects=1
+subscribe written: id=4 broadcast=smoke-rust-4258-11669.hang track=0.avc3
+subscribe ok: id=4 broadcast=smoke-rust-4258-11669.hang track=0.avc3
+received 7230 bytes from smoke-rust-4258-11669.hang
 subscribe_namespace error: connection error: closed (source=session)
-announced: broadcast=smoke-rust-4040-28371.hang active=false
+announced: broadcast=smoke-rust-4258-11669.hang active=false
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -47,5 +47,6 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=2 broadcast=smoke-rust-4040-28371.hang track=catalog.json error=remote error: 0
-subscribe error: id=4 broadcast=smoke-rust-4040-28371.hang track=0.avc3 error=remote error: 0
+subscribe error: id=4 broadcast=smoke-rust-4258-11669.hang track=0.avc3 error=remote error: 0
+subscribe error: id=2 broadcast=smoke-rust-4258-11669.hang track=catalog.json error=remote error: 0
+dropping a group with no head: alias=3797 group=64669 start=601092

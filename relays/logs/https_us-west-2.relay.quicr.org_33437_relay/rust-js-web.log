@@ -5,18 +5,15 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4040-17925.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4040-17925.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4040-17925.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4040-17925.hang track=catalog.json
-[page] joining fetch: id=4 group=10340
-[page] received catalog hang smoke-rust-4040-17925.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4040-17925.hang track=0.avc3
-[page] join head: group=10340 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4040-17925.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4040-17925.hang track=0.avc3
-[page] joining fetch: id=8 group=67586
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31783
-[page] the head answered group 1015433, not 67586, joining at the next whole group
-[page] dropping a group with no head: alias=10529442306764331093 group=67586 start=947847
-decoded 1 frames from smoke-rust-4040-17925.hang (vite)
+[page] announced: broadcast=smoke-rust-4258-24963.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4258-24963.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4258-24963.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4258-24963.hang track=catalog.json
+[page] joining fetch: id=4 group=10350
+[page] received catalog hang smoke-rust-4258-24963.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4258-24963.hang track=0.avc3
+[page] join head: group=10350 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4258-24963.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4258-24963.hang track=0.avc3
+[page] joining fetch: id=8 group=1014311
+decoded 1 frames from smoke-rust-4258-24963.hang (vite)

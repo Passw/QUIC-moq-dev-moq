@@ -1,9 +1,17 @@
-[2m2026-12-24T15:42:16.262635Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675836211 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-24T15:42:16.262743Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6234201706648762
-[2m2026-12-24T15:42:16.272394Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-24T15:42:16.272410Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-24T15:42:16.279038Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m024043d184c5d0425c0340d9e7eebc54
-[2m2026-12-24T15:42:16.279065Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://fb.mvfst.net:9448
-[2m2026-12-24T15:42:16.386127Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-24T15:42:16.386150Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://fb.mvfst.net:9448 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-24T15:42:17.764470Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-25T15:57:39.944218Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939020 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-25T15:57:39.944363Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m4494979233589402
+[2m2026-12-25T15:57:39.949077Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-25T15:57:39.949092Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-25T15:57:39.949637Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://fb.mvfst.net:9448
+[2m2026-12-25T15:57:39.950053Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m67c39d9f5362fdd945375c952ed49e99
+[2m2026-12-25T15:57:40.129157Z[0m [31mERROR[0m [2mrustls_platform_verifier::verification::others[0m[2m:[0m failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798214260 (UNIX), but certificate is not valid after 1798130728 (83532 seconds ago)
+[2m2026-12-25T15:57:40.129246Z[0m [33m WARN[0m [2mmoq_tokio::client[0m[2m:[0m QUIC connection failed [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798214260 (UNIX), but certificate is not valid after 1798130728 (83532 seconds ago)
+[2m2026-12-25T15:57:40.129289Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798214260 (UNIX), but certificate is not valid after 1798130728 (83532 seconds ago)
+Error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798214260 (UNIX), but certificate is not valid after 1798130728 (83532 seconds ago)
+[vost#0:0/libx264 @ 0x55dc9b487580] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/h264 @ 0x55dc9b487180] Error muxing a packet
+[out#0/h264 @ 0x55dc9b487180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x55dc9b487180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x55dc9b487180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x55dc9b487180] Error closing file: Broken pipe
