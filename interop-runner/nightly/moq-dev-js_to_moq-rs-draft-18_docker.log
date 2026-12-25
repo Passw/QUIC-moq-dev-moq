@@ -4,27 +4,27 @@ Running interop tests...
   Relay:  ghcr.io/englishm/moq-interop-runner-moq-relay-ietf-draft-18:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
   URL:    https://relay:4443
-time="2026-12-24T16:25:37Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-24T16:25:37Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-24T16:25:37Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-24T16:25:37Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-24T16:25:37Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-25T16:24:03Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-25T16:24:03Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-25T16:24:03Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-25T16:24:03Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-25T16:24:03Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-relay-1 Recreate 
  Container runner-upstream-relay-1 Recreated 
  Container runner-upstream-test-client-1 Recreate 
  Container runner-upstream-test-client-1 Recreated 
 Attaching to relay-1, test-client-1
  Container runner-upstream-relay-1 Starting 
- Container runner-upstream-relay-1 Started 
- Container runner-upstream-relay-1 Waiting 
 relay-1  | Starting moq-rs relay on port 4443
 relay-1  |   Cert: /certs/cert.pem
 relay-1  |   Key:  /certs/priv.key
 relay-1  |   Mlog: /mlog
-relay-1  | [2m2026-12-24T16:25:38.409989Z[0m [32m INFO[0m [2mmoq_relay_ietf[0m[2m:[0m using file coordinator: /tmp/moq-coordinator.json
-relay-1  | [2m2026-12-24T16:25:38.410047Z[0m [32m INFO[0m [2mmoq_native_ietf::quic[0m[2m:[0m UDP socket bound [3mbind[0m[2m=[0m0.0.0.0:4443 [3mlocal[0m[2m=[0m0.0.0.0:4443 [3mdual_stack[0m[2m=[0mfalse
-relay-1  | [2m2026-12-24T16:25:38.410375Z[0m [32m INFO[0m [2mmoq_relay_ietf::relay[0m[2m:[0m mlog output enabled: /mlog
-relay-1  | [2m2026-12-24T16:25:38.410585Z[0m [32m INFO[0m [2mmoq_relay_ietf::relay[0m[2m:[0m listening on 0.0.0.0:4443
+ Container runner-upstream-relay-1 Started 
+ Container runner-upstream-relay-1 Waiting 
+relay-1  | [2m2026-12-25T16:24:03.590298Z[0m [32m INFO[0m [2mmoq_relay_ietf[0m[2m:[0m using file coordinator: /tmp/moq-coordinator.json
+relay-1  | [2m2026-12-25T16:24:03.590333Z[0m [32m INFO[0m [2mmoq_native_ietf::quic[0m[2m:[0m UDP socket bound [3mbind[0m[2m=[0m0.0.0.0:4443 [3mlocal[0m[2m=[0m0.0.0.0:4443 [3mdual_stack[0m[2m=[0mfalse
+relay-1  | [2m2026-12-25T16:24:03.590496Z[0m [32m INFO[0m [2mmoq_relay_ietf::relay[0m[2m:[0m mlog output enabled: /mlog
+relay-1  | [2m2026-12-25T16:24:03.590612Z[0m [32m INFO[0m [2mmoq_relay_ietf::relay[0m[2m:[0m listening on 0.0.0.0:4443
  Container runner-upstream-relay-1 Healthy 
  Container runner-upstream-test-client-1 Starting 
  Container runner-upstream-test-client-1 Started 
@@ -32,71 +32,71 @@ test-client-1  | TAP version 14
 test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.22.2)
 test-client-1  | # Relay: https://relay:4443
 test-client-1  | 1..8
-relay-1        | [2m2026-12-24T16:25:44.426177Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m4eb85511c6e8be6df4c131115d3afa1f61abf563[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:09.478255Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m1e4e6acf7c725e30926ee6b3d15308bc90bfa1b7[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:44.431843Z[0m [32m INFO[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m4eb85511c6e8be6df4c131115d3afa1f61abf563[1m}[0m[2m:[0m [2mmoq_relay_ietf::auth::scope[0m[2m:[0m scope has no token authorization policy; admitting sessions on scope permissions alone [3mscope_present[0m[2m=[0mfalse
-relay-1        | [2m2026-12-24T16:25:44.431892Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m4eb85511c6e8be6df4c131115d3afa1f61abf563 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:09.482495Z[0m [32m INFO[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m1e4e6acf7c725e30926ee6b3d15308bc90bfa1b7[1m}[0m[2m:[0m [2mmoq_relay_ietf::auth::scope[0m[2m:[0m scope has no token authorization policy; admitting sessions on scope permissions alone [3mscope_present[0m[2m=[0mfalse
+relay-1        | [2m2026-12-25T16:24:09.482532Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m1e4e6acf7c725e30926ee6b3d15308bc90bfa1b7 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | ok 1 - setup-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 191
+test-client-1  |   duration_ms: 106
 test-client-1  |   ...
-relay-1        | [2m2026-12-24T16:25:44.510812Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m2b388882ba92461c9d321cd6f9f7f1e67129e6e4[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:09.499125Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m48f11ade41d5f2d7a6d74cddcab0a22d91ac5375[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:44.511798Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m2b388882ba92461c9d321cd6f9f7f1e67129e6e4 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:09.499812Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m48f11ade41d5f2d7a6d74cddcab0a22d91ac5375 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:44.515902Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m2b388882ba92461c9d321cd6f9f7f1e67129e6e4 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
-relay-1        | [2m2026-12-24T16:25:44.516394Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
+relay-1        | [2m2026-12-25T16:24:09.502586Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m48f11ade41d5f2d7a6d74cddcab0a22d91ac5375 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:09.502913Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
 test-client-1  | ok 2 - announce-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 511
+test-client-1  |   duration_ms: 508
 test-client-1  |   ...
-relay-1        | [2m2026-12-24T16:25:45.019783Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m6ad425fac7558ad695b42eb613d799e1f88b337a[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:10.006140Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m14513274ae00726c2173ceeedd4480f87b31b2bb[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:45.020696Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m6ad425fac7558ad695b42eb613d799e1f88b337a [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:10.006825Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m14513274ae00726c2173ceeedd4480f87b31b2bb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:45.022078Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m6ad425fac7558ad695b42eb613d799e1f88b337a [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
-relay-1        | [2m2026-12-24T16:25:45.022168Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
-relay-1        | [2m2026-12-24T16:25:45.523666Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m6ad425fac7558ad695b42eb613d799e1f88b337a [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:10.007916Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m14513274ae00726c2173ceeedd4480f87b31b2bb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:10.007991Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
+relay-1        | [2m2026-12-25T16:24:10.509593Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m14513274ae00726c2173ceeedd4480f87b31b2bb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
 test-client-1  | ok 3 - publish-namespace-done
 test-client-1  |   ---
-test-client-1  |   duration_ms: 707
+test-client-1  |   duration_ms: 706
 test-client-1  |   ...
-relay-1        | [2m2026-12-24T16:25:45.726569Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0mf1d4da833e439f2e29322a7cddf92395583d3f43[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:10.711710Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m815d6d6215a68531271a045ff4859c3d1e0b8dfc[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:45.728403Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mf1d4da833e439f2e29322a7cddf92395583d3f43 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:10.712675Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m815d6d6215a68531271a045ff4859c3d1e0b8dfc [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m2026-12-24T16:25:45.735983Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mf1d4da833e439f2e29322a7cddf92395583d3f43 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a
-relay-1        | [2m2026-12-24T16:25:45.736338Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m79ab7ddd7e9e59f9862b6bb6da5db0ee82a7f253[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:10.717947Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m815d6d6215a68531271a045ff4859c3d1e0b8dfc [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168
+relay-1        | [2m2026-12-25T16:24:10.718325Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m85ab2c434a7c9e1b7dc33223ec4105109b74150f[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
+relay-1        | [2m2026-12-25T16:24:10.721568Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m85ab2c434a7c9e1b7dc33223ec4105109b74150f [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:45.737936Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m79ab7ddd7e9e59f9862b6bb6da5db0ee82a7f253 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
-relay-1        | [2m2026-12-24T16:25:45.739446Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m79ab7ddd7e9e59f9862b6bb6da5db0ee82a7f253 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a } [3mnamespace[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a
-relay-1        | [2m2026-12-24T16:25:45.739580Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70.7375627363726962652d6e616d6573706163652d6c6966656379636c65.3632616237653264316231333762653539303934393133383564346433303961
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a active=true
-relay-1        | [2m2026-12-24T16:25:45.742201Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m79ab7ddd7e9e59f9862b6bb6da5db0ee82a7f253 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/62ab7e2d1b137be5909491385d4d309a active=false
+relay-1        | [2m2026-12-25T16:24:10.722724Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m85ab2c434a7c9e1b7dc33223ec4105109b74150f [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168 } [3mnamespace[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168
+relay-1        | [2m2026-12-25T16:24:10.722814Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70.7375627363726962652d6e616d6573706163652d6c6966656379636c65.3736373337643534303561353637613063626666306331306435623437313638
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168 active=true
+relay-1        | [2m2026-12-25T16:24:10.724685Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m85ab2c434a7c9e1b7dc33223ec4105109b74150f [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/76737d5405a567a0cbff0c10d5b47168 active=false
 test-client-1  | ok 4 - subscribe-namespace-lifecycle
 test-client-1  |   ---
-test-client-1  |   duration_ms: 20
+test-client-1  |   duration_ms: 17
 test-client-1  |   test_spec_revision: 1
 test-client-1  |   ...
-relay-1        | [2m2026-12-24T16:25:45.746523Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m655b6cb7b5f24f8dd1dccda0be290e470ca6861e[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:10.727912Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0ma8c2384b521d00dc752915843b06c07ec4871f41[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:45.747323Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m655b6cb7b5f24f8dd1dccda0be290e470ca6861e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:10.728406Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0ma8c2384b521d00dc752915843b06c07ec4871f41 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m2026-12-24T16:25:45.750720Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m655b6cb7b5f24f8dd1dccda0be290e470ca6861e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/nonexistent/namespace
+relay-1        | [2m2026-12-25T16:24:10.730937Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0ma8c2384b521d00dc752915843b06c07ec4871f41 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/nonexistent/namespace
 test-client-1  | ok 5 - subscribe-error
 test-client-1  |   ---
-test-client-1  |   duration_ms: 310
+test-client-1  |   duration_ms: 307
 test-client-1  |   ...
 test-client-1  | subscribe_namespace error: connection error: closed (source=session)
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
@@ -132,35 +132,35 @@ test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
 test-client-1  |   DATA_CLONE_ERR: 25,
 test-client-1  |   toString: [Function: toString],
 test-client-1  | }
-relay-1        | [2m2026-12-24T16:25:46.061239Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0mcbf3290dfc87e4316186d97d8e59073a8bbb7091[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:11.037319Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0mb46f5e8211ca69abcc3d115c4f590f945ed9a26e[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.062102Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mcbf3290dfc87e4316186d97d8e59073a8bbb7091 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.037981Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mb46f5e8211ca69abcc3d115c4f590f945ed9a26e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:46.063379Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mcbf3290dfc87e4316186d97d8e59073a8bbb7091 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
-relay-1        | [2m2026-12-24T16:25:46.063508Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
-relay-1        | [2m2026-12-24T16:25:46.366392Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m84911f3921b17d13f7632d87bc78e3ca0b5372cb[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:11.039762Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mb46f5e8211ca69abcc3d115c4f590f945ed9a26e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.039887Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
+relay-1        | [2m2026-12-25T16:24:11.343563Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0me144cdeddab21905563c942224542d40b8f62fad[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.367401Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m84911f3921b17d13f7632d87bc78e3ca0b5372cb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.344348Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0me144cdeddab21905563c942224542d40b8f62fad [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m2026-12-24T16:25:46.369664Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m84911f3921b17d13f7632d87bc78e3ca0b5372cb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.346233Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0me144cdeddab21905563c942224542d40b8f62fad [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop
 test-client-1  | announced: broadcast=moq-test/interop active=true
 test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m2026-12-24T16:25:46.382081Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m84911f3921b17d13f7632d87bc78e3ca0b5372cb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/interop, track_name: test-track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
-relay-1        | [2m2026-12-24T16:25:46.382131Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m84911f3921b17d13f7632d87bc78e3ca0b5372cb [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track [3msource[0m[2m=[0m"local"
-relay-1        | [2m2026-12-24T16:25:46.382162Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mcbf3290dfc87e4316186d97d8e59073a8bbb7091 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
+relay-1        | [2m2026-12-25T16:24:11.355737Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0me144cdeddab21905563c942224542d40b8f62fad [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/interop, track_name: test-track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
+relay-1        | [2m2026-12-25T16:24:11.355795Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0me144cdeddab21905563c942224542d40b8f62fad [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track [3msource[0m[2m=[0m"local"
+relay-1        | [2m2026-12-25T16:24:11.355822Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mb46f5e8211ca69abcc3d115c4f590f945ed9a26e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m2026-12-24T16:25:46.395421Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mcbf3290dfc87e4316186d97d8e59073a8bbb7091 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.365631Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mb46f5e8211ca69abcc3d115c4f590f945ed9a26e [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
 test-client-1  | ok 6 - announce-subscribe
 test-client-1  |   ---
-test-client-1  |   duration_ms: 342
+test-client-1  |   duration_ms: 333
 test-client-1  |   ...
 test-client-1  | announced: broadcast=moq-test/interop active=false
-relay-1        | [2m2026-12-24T16:25:46.399542Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0mdecab166d3e92dcf61b8ea048959dacdab13badd[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:11.368513Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m400324f44771f8592c7f350904d154ce74ecfe77[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | error processing bidi stream 549 |      * wire, and the thrown {@link UpdateFailed} ends the subscription.
 test-client-1  | 550 |      */
 test-client-1  | 551 |     async #decodeUpdate(request, framed) {
@@ -177,67 +177,100 @@ test-client-1  |
 test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=publish done: status=0x0 reason=cancelled
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.402973Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mdecab166d3e92dcf61b8ea048959dacdab13badd [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.370814Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m400324f44771f8592c7f350904d154ce74ecfe77 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m2026-12-24T16:25:46.404416Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mdecab166d3e92dcf61b8ea048959dacdab13badd [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop
-relay-1        | [2m2026-12-24T16:25:46.907801Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m8067e23dcc3811ff6e8038f94e6ece5f46474ff2[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:11.371674Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m400324f44771f8592c7f350904d154ce74ecfe77 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.876008Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m1343b47168edbc26b5da2231ac3cc9d29754fa29[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.908826Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m8067e23dcc3811ff6e8038f94e6ece5f46474ff2 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.876769Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m1343b47168edbc26b5da2231ac3cc9d29754fa29 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:46.910028Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m8067e23dcc3811ff6e8038f94e6ece5f46474ff2 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
-relay-1        | [2m2026-12-24T16:25:46.910128Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
+relay-1        | [2m2026-12-25T16:24:11.877848Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m1343b47168edbc26b5da2231ac3cc9d29754fa29 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/interop } [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.877945Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.696e7465726f70
 test-client-1  | announced: broadcast=moq-test/interop active=true
 test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m2026-12-24T16:25:46.912764Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mdecab166d3e92dcf61b8ea048959dacdab13badd [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/interop, track_name: test-track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
-relay-1        | [2m2026-12-24T16:25:46.912810Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0mdecab166d3e92dcf61b8ea048959dacdab13badd [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track [3msource[0m[2m=[0m"local"
-relay-1        | [2m2026-12-24T16:25:46.912830Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m8067e23dcc3811ff6e8038f94e6ece5f46474ff2 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
+relay-1        | [2m2026-12-25T16:24:11.880362Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m400324f44771f8592c7f350904d154ce74ecfe77 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/interop, track_name: test-track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
+relay-1        | [2m2026-12-25T16:24:11.880404Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m400324f44771f8592c7f350904d154ce74ecfe77 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track [3msource[0m[2m=[0m"local"
+relay-1        | [2m2026-12-25T16:24:11.880425Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m1343b47168edbc26b5da2231ac3cc9d29754fa29 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/interop, name: test-track } [3mnamespace[0m[2m=[0m/moq-test/interop [3mtrack[0m[2m=[0mtest-track
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m2026-12-24T16:25:46.915567Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m8067e23dcc3811ff6e8038f94e6ece5f46474ff2 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
+relay-1        | [2m2026-12-25T16:24:11.882985Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m1343b47168edbc26b5da2231ac3cc9d29754fa29 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/interop
 test-client-1  | ok 7 - subscribe-before-announce
 test-client-1  |   ---
-test-client-1  |   duration_ms: 519
+test-client-1  |   duration_ms: 517
 test-client-1  |   ...
-test-client-1  | publish done: broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=publish done: status=0x0 reason=cancelled
 test-client-1  | announced: broadcast=moq-test/interop active=false
-test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=remote error: 0 (connection error: closed)
-relay-1        | [2m2026-12-24T16:25:46.919154Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+test-client-1  | publish done: broadcast=moq-test/interop track=test-track
+relay-1        | [2m2026-12-25T16:24:11.885802Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.919965Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.886420Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
-relay-1        | [2m2026-12-24T16:25:46.922065Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b
-relay-1        | [2m2026-12-24T16:25:46.922147Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.646174612d73756267726f75702d6261736963.6238356437356234376235666132393234666339653163383237396364663162
-relay-1        | [2m2026-12-24T16:25:46.923445Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
+relay-1        | [2m2026-12-25T16:24:11.888197Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m serving PUBLISH_NAMESPACE: PublishNamespaceInfo { request_id: 0, namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28 } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28
+relay-1        | [2m2026-12-25T16:24:11.888269Z[0m [32m INFO[0m [2mmoq_relay_ietf::file_coordinator[0m[2m:[0m registering namespace [3mnamespace[0m[2m=[0m6d6f712d74657374.646174612d73756267726f75702d6261736963.3739613132623965633631343565386564383234366132373063366337633238
+relay-1        | [2m2026-12-25T16:24:11.889329Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151[1m}[0m[2m:[0m [2mmoq_transport::session[0m[2m:[0m Failed to create mlog: Permission denied (os error 13)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-18
-relay-1        | [2m2026-12-24T16:25:46.924131Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
+relay-1        | [2m2026-12-25T16:24:11.889998Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::session[0m[2m:[0m session established [3mpublish_permitted[0m[2m=[0mtrue [3msubscribe_permitted[0m[2m=[0mtrue
 test-client-1  | peer SETUP options: vars=[] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m2026-12-24T16:25:46.928077Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b active=true
-test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [2m2026-12-24T16:25:46.930607Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, track_name: track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack
-relay-1        | [2m2026-12-24T16:25:46.930675Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3msource[0m[2m=[0m"local"
-relay-1        | [2m2026-12-24T16:25:46.930837Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack
-test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [2m2026-12-24T16:25:47.030637Z[0m [33m WARN[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m failed forwarding subscribe: Track { namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3merror[0m[2m=[0m"closed, code=2"
-relay-1        | [2m2026-12-24T16:25:47.032501Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m17682eec7aa36a6071e45fdabdcedc0b30832790 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b
-test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2m2026-12-25T16:24:11.892852Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe namespace [3mnamespace_prefix[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28 active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2m2026-12-25T16:24:11.895019Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe: SubscribeInfo { id: 2, track_namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, track_name: track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack
+relay-1        | [2m2026-12-25T16:24:11.895059Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m serving subscribe from local: Track { namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3msource[0m[2m=[0m"local"
+relay-1        | [2m2026-12-25T16:24:11.895077Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m forwarding subscribe: Track { namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack
+test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2m2026-12-25T16:24:11.998216Z[0m [33m WARN[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m failed forwarding subscribe: Track { namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, name: track } [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3merror[0m[2m=[0m"closed, code=2"
+relay-1        | [2m2026-12-25T16:24:11.999695Z[0m [32m INFO[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m9e50987041fdd68b59acb638fb70b732a624bb08 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::consumer[0m[2m:[0m PUBLISH_NAMESPACE closed [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28
+test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 test-client-1  | ok 8 - data-subgroup-basic
-relay-1        | [2m2026-12-24T16:25:47.033037Z[0m [33m WARN[0m [1mmoq_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef[1m}[0m[2m:[0m [2mmoq_transport::session::reader[0m[2m:[0m [READER] decode: stream ended while waiting for data (have=0 bytes, need=1)
 test-client-1  |   ---
-relay-1        | [2m2026-12-24T16:25:47.033195Z[0m [33m WARN[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m74d7f2e134026c58863ab61d7cd810a2ef87feef [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m failed serving subscribe [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3msubscribe_info[0m[2m=[0mSubscribeInfo { id: 2, track_namespace: /moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, track_name: track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3merror[0m[2m=[0m"serve error: closed, code=2"
-test-client-1  |   duration_ms: 118
+relay-1        | [2m2026-12-25T16:24:12.000144Z[0m [33m WARN[0m [1mmoq_relay_session[0m[1m{[0m[3msession_id[0m[2m=[0m0cf4a4c23e1f75975b940594cb1d930018b75151 [3minterface[0m[2m=[0mPublic [3mscope_present[0m[2m=[0mfalse[1m}[0m[2m:[0m [2mmoq_relay_ietf::producer[0m[2m:[0m failed serving subscribe [3mnamespace[0m[2m=[0m/moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [3mtrack[0m[2m=[0mtrack [3msubscribe_info[0m[2m=[0mSubscribeInfo { id: 2, track_namespace: /moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0, track_name: track, subscriber_priority: 127, group_order: Descending, forward: true, filter_type: LargestObject, start_location: None, end_group_id: None, filter: Some(SubscriptionFilter { filter_type: LargestObject, start_location: None, end_group_id: None }), params: { {16: 1}, {32: 127}, {33: [02]}, {34: 2} }, track_status: false } [3merror[0m[2m=[0m"serve error: closed, code=2"
+test-client-1  |   duration_ms: 117
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   ...
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/b85d75b47b5fa2924fc9e1c8279cdf1b active=false
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/79a12b9ec6145e8ed8246a270c6c7c28 active=false
+test-client-1  | subscribe_namespace error: connection error: closed (source=session)
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
+test-client-1  |   source: "session",
+test-client-1  |   streamErrorCode: null,
+test-client-1  |   code: 0,
+test-client-1  |   name: "WebTransportError",
+test-client-1  |   message: "connection error: closed",
+test-client-1  |   INDEX_SIZE_ERR: 1,
+test-client-1  |   DOMSTRING_SIZE_ERR: 2,
+test-client-1  |   HIERARCHY_REQUEST_ERR: 3,
+test-client-1  |   WRONG_DOCUMENT_ERR: 4,
+test-client-1  |   INVALID_CHARACTER_ERR: 5,
+test-client-1  |   NO_DATA_ALLOWED_ERR: 6,
+test-client-1  |   NO_MODIFICATION_ALLOWED_ERR: 7,
+test-client-1  |   NOT_FOUND_ERR: 8,
+test-client-1  |   NOT_SUPPORTED_ERR: 9,
+test-client-1  |   INUSE_ATTRIBUTE_ERR: 10,
+test-client-1  |   INVALID_STATE_ERR: 11,
+test-client-1  |   SYNTAX_ERR: 12,
+test-client-1  |   INVALID_MODIFICATION_ERR: 13,
+test-client-1  |   NAMESPACE_ERR: 14,
+test-client-1  |   INVALID_ACCESS_ERR: 15,
+test-client-1  |   VALIDATION_ERR: 16,
+test-client-1  |   TYPE_MISMATCH_ERR: 17,
+test-client-1  |   SECURITY_ERR: 18,
+test-client-1  |   NETWORK_ERR: 19,
+test-client-1  |   ABORT_ERR: 20,
+test-client-1  |   URL_MISMATCH_ERR: 21,
+test-client-1  |   QUOTA_EXCEEDED_ERR: 22,
+test-client-1  |   TIMEOUT_ERR: 23,
+test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
+test-client-1  |   DATA_CLONE_ERR: 25,
+test-client-1  |   toString: [Function: toString],
+test-client-1  | }
 [Ktest-client-1 exited with code 0
  Compose Stopping Aborting on container exit...
  Container runner-upstream-test-client-1 Stopping 
