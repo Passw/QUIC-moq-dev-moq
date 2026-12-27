@@ -1,11 +1,10 @@
-[2m2026-12-26T15:17:51.870716Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939430 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-26T15:17:51.870814Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m2131347963738110
-[2m2026-12-26T15:17:51.874563Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-26T15:17:51.874580Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-26T15:17:51.875977Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://lminiero.it:9000
-[2m2026-12-26T15:17:51.876251Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m259f272c71bbdebe511d32380e6e742c
-[2m2026-12-26T15:17:53.722375Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-26T15:17:53.722408Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://lminiero.it:9000 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-26T15:18:00.444598Z[0m [33m WARN[0m [2mmoq_mux::container::consumer[0m[2m:[0m current group evicted; skipping to next buffered group [3mtrack[0m[2m=[0m"0.avc3" [3mgroup[0m[2m=[0m4825042 [3merror[0m[2m=[0mMoq(Stream(Old))
-[2m2026-12-26T15:18:00.445192Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-27T15:31:05.972267Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675835801 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-27T15:31:05.972383Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m511247479703193
+[2m2026-12-27T15:31:05.984020Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-27T15:31:05.984042Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-27T15:31:05.986206Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m28c684415f1d589ce3b8a73a47dfcb6a
+[2m2026-12-27T15:31:05.986372Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://lminiero.it:9000
+[2m2026-12-27T15:31:08.812996Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-27T15:31:08.813019Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://lminiero.it:9000 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-27T15:31:13.963725Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
 Error: Broken pipe (os error 32)
