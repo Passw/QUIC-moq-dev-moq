@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-27T15:42:07Z",
-    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/52127224972",
+    "generated": "2026-12-28T18:57:09Z",
+    "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/52359170660",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -88,19 +88,19 @@
         "total": 6
       },
       "moqt://draft-18-interop.cloudflare.mediaoverquic.com:443": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 1,
+        "passed": 0,
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 0,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
@@ -190,15 +190,19 @@
         "total": 6
       },
       "moqt://moq-relay.red5.net:4433": {
-        "ok": false,
-        "versions": [],
-        "passed": 0,
+        "ok": true,
+        "versions": [
+          "moq-transport-22"
+        ],
+        "passed": 1,
         "total": 1
       },
       "https://moq-relay.red5.net:4433/moq": {
-        "ok": false,
-        "versions": [],
-        "passed": 0,
+        "ok": true,
+        "versions": [
+          "moq-transport-22"
+        ],
+        "passed": 6,
         "total": 6
       },
       "https://34-72-6-160.sslip.io:443/moq-test": {
@@ -243,9 +247,7 @@
       },
       "https://relay.moqt.research.skyway.io:443": {
         "ok": false,
-        "versions": [
-          "moq-transport-18"
-        ],
+        "versions": [],
         "passed": 0,
         "total": 6
       }

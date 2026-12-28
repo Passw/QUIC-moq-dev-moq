@@ -1,13 +1,16 @@
-[2m2026-12-27T15:41:04.738195Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675835801 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-27T15:41:04.738305Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m8432758715156763
-[2m2026-12-27T15:41:04.741901Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-27T15:41:04.741918Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-27T15:41:04.745572Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m24f18375416e45518de417f63d0387a8
-[2m2026-12-27T15:41:04.745593Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
-[2m2026-12-27T15:41:05.308957Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-27T15:41:05.309000Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-27T15:41:05.607478Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-27T15:41:10.758557Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-27T15:41:15.607522Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m1.000019s [3mdeclared[0m[2m=[0m952.603ms
-[2m2026-12-27T15:41:20.908765Z[0m [33m WARN[0m [2mmoq_net::ietf::publisher[0m[2m:[0m publish_namespace error RequestError { error_code: 1, reason_phrase: "namespace does not belong to the token's appId", retry_interval: 0 }
-[2m2026-12-27T15:41:35.770452Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-28T18:56:06.338739Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675836211 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-28T18:56:06.338851Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m1885552916357351
+[2m2026-12-28T18:56:06.343940Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-28T18:56:06.343966Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-28T18:56:06.344385Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m14771dd379e6045a248c9460825b01c1
+[2m2026-12-28T18:56:06.344394Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
+[2m2026-12-28T18:56:17.199323Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m1.000025s [3mdeclared[0m[2m=[0m952.571ms
+[2m2026-12-28T18:56:36.345368Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mconnect timed out after 30s
+Error: connect timed out after 30s
+[vost#0:0/libx264 @ 0x564be2ce9580] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/h264 @ 0x564be2ce9180] Error muxing a packet
+[out#0/h264 @ 0x564be2ce9180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x564be2ce9180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x564be2ce9180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x564be2ce9180] Error closing file: Broken pipe

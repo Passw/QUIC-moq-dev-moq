@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T15:42:07Z",
-  "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/52127224972",
+  "generated": "2026-12-28T18:57:09Z",
+  "run_url": "https://github.com/Passw/QUIC-moq-dev-moq/actions/runs/52359170660",
   "registry": "https://raw.githubusercontent.com/englishm/moq-interop-runner/main/implementations.json",
   "pairs": [
     "rust → rust",
@@ -444,16 +444,16 @@
       "url": "moqt://draft-18-interop.cloudflare.mediaoverquic.com:443",
       "transport": "QUIC",
       "required": false,
-      "ok": true,
+      "ok": false,
       "versions": [
         "moq-transport-18"
       ],
       "cells": {
         "rust → rust": {
-          "status": "PASS",
+          "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "connected, nothing subscribed: catalog not served, waiting for the next identity err=moq: unroutable path=smoke-rust-4241-21484.hang format=Hang",
           "sub_log": "moqt_draft-18-interop.cloudflare.mediaoverquic.com_443/rust-rust.log",
           "pub_log": "moqt_draft-18-interop.cloudflare.mediaoverquic.com_443/pub-rust.log"
         }
@@ -465,56 +465,56 @@
       "url": "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq",
       "transport": "WebTransport",
       "required": false,
-      "ok": true,
+      "ok": false,
       "versions": [
         "moq-transport-18"
       ],
       "cells": {
         "rust → rust": {
-          "status": "PASS",
-          "pub_version": "moq-transport-18",
+          "status": "FAIL",
+          "pub_version": "",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "connected, nothing subscribed: session error err=protocol violation",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/rust-rust.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-rust.log"
         },
         "rust → js-web": {
-          "status": "PASS",
-          "pub_version": "moq-transport-18",
+          "status": "FAIL",
+          "pub_version": "",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "connected, nothing subscribed",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/rust-js-web.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-rust.log"
         },
         "rust → js-bun": {
-          "status": "PASS",
-          "pub_version": "moq-transport-18",
+          "status": "FAIL",
+          "pub_version": "",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "connected, nothing subscribed: error: timed out waiting for data",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/rust-js-bun.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-rust.log"
         },
         "js-web → rust": {
-          "status": "PASS",
+          "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "connected, nothing subscribed: catalog not served, waiting for the next identity err=moq: unroutable path=smoke-js-web-4241-7525.hang format=Hang",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/js-web-rust.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-js-web.log"
         },
         "js-web → js-web": {
-          "status": "PASS",
+          "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4241-7525.hang track=catalog.json error=broadcast identity retired",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/js-web-js-web.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-js-web.log"
         },
         "js-web → js-bun": {
-          "status": "PASS",
+          "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4241-7525.hang track=catalog.json error=broadcast identity retired",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/js-web-js-bun.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-js-web.log"
         }
@@ -918,7 +918,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798385746 (UNIX), but certificate is not valid after 1798130728 (255018 seconds ago)",
+          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798483932 (UNIX), but certificate is not valid after 1798130728 (353204 seconds ago)",
           "sub_log": "https_fb.mvfst.net_9448_moq-relay/rust-rust.log",
           "pub_log": "https_fb.mvfst.net_9448_moq-relay/pub-rust.log"
         },
@@ -934,7 +934,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798385746 (UNIX), but certificate is not valid after 1798130728 ",
+          "reason": "not connected: error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798483933 (UNIX), but certificate is not valid after 1798130728 ",
           "sub_log": "https_fb.mvfst.net_9448_moq-relay/rust-js-bun.log",
           "pub_log": "https_fb.mvfst.net_9448_moq-relay/pub-rust.log"
         },
@@ -942,7 +942,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798385777 (UNIX), but certificate is not valid after 1798130728 (255049 seconds ago)",
+          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798483964 (UNIX), but certificate is not valid after 1798130728 (353236 seconds ago)",
           "sub_log": "https_fb.mvfst.net_9448_moq-relay/js-web-rust.log",
           "pub_log": "https_fb.mvfst.net_9448_moq-relay/pub-js-web.log"
         },
@@ -958,7 +958,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798385777 (UNIX), but certificate is not valid after 1798130728 ",
+          "reason": "not connected: error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798483964 (UNIX), but certificate is not valid after 1798130728 ",
           "sub_log": "https_fb.mvfst.net_9448_moq-relay/js-web-js-bun.log",
           "pub_log": "https_fb.mvfst.net_9448_moq-relay/pub-js-web.log"
         }
@@ -977,7 +977,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798385808 (UNIX), but certificate is not valid after 1798130728 (255080 seconds ago)",
+          "reason": "not connected: failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798483995 (UNIX), but certificate is not valid after 1798130728 (353267 seconds ago)",
           "sub_log": "moqt_fb.mvfst.net_9448_moq-relay/rust-rust.log",
           "pub_log": "moqt_fb.mvfst.net_9448_moq-relay/pub-rust.log"
         }
@@ -1004,7 +1004,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001012us. Timeout:4s num_undecryptable_packets: 0 {}).",
+          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001979us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_quichemoq.dev_443/rust-js-web.log",
           "pub_log": "https_quichemoq.dev_443/pub-rust.log"
         },
@@ -1028,7 +1028,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4000805us. Timeout:4s num_undecryptable_packets: 0 {}).",
+          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001187us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_quichemoq.dev_443/js-web-js-web.log",
           "pub_log": "https_quichemoq.dev_443/pub-js-web.log"
         },
@@ -1048,14 +1048,16 @@
       "url": "moqt://moq-relay.red5.net:4433",
       "transport": "QUIC",
       "required": false,
-      "ok": false,
-      "versions": [],
+      "ok": true,
+      "versions": [
+        "moq-transport-22"
+      ],
       "cells": {
         "rust → rust": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "moqt_moq-relay.red5.net_4433/rust-rust.log",
           "pub_log": "moqt_moq-relay.red5.net_4433/pub-rust.log"
         }
@@ -1067,54 +1069,56 @@
       "url": "https://moq-relay.red5.net:4433/moq",
       "transport": "WebTransport",
       "required": false,
-      "ok": false,
-      "versions": [],
+      "ok": true,
+      "versions": [
+        "moq-transport-22"
+      ],
       "cells": {
         "rust → rust": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/rust-rust.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-rust.log"
         },
         "rust → js-web": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001268us. Timeout:4s num_undecryptable_packets: 0 {}).",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/rust-js-web.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-rust.log"
         },
         "rust → js-bun": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected: error: timed out waiting for data",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/rust-js-bun.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-rust.log"
         },
         "js-web → rust": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/js-web-rust.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-js-web.log"
         },
         "js-web → js-web": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001456us. Timeout:4s num_undecryptable_packets: 0 {}).",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/js-web-js-web.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-js-web.log"
         },
         "js-web → js-bun": {
-          "status": "FAIL",
-          "pub_version": "",
-          "sub_version": "",
-          "reason": "not connected: error: timed out waiting for data",
+          "status": "PASS",
+          "pub_version": "moq-transport-22",
+          "sub_version": "moq-transport-22",
+          "reason": "",
           "sub_log": "https_moq-relay.red5.net_4433_moq/js-web-js-bun.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-js-web.log"
         }
@@ -1267,7 +1271,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4255-24806.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4241-977.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/rust-js-web.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-rust.log"
         },
@@ -1275,7 +1279,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4255-24806.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4241-977.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/rust-js-bun.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-rust.log"
         },
@@ -1291,7 +1295,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4255-18496.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4241-31090.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/js-web-js-web.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-js-web.log"
         },
@@ -1299,7 +1303,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4255-18496.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4241-31090.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/js-web-js-bun.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-js-web.log"
         }
@@ -1312,55 +1316,53 @@
       "transport": "WebTransport",
       "required": false,
       "ok": false,
-      "versions": [
-        "moq-transport-18"
-      ],
+      "versions": [],
       "cells": {
         "rust → rust": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error err=unauthorized reason=namespace does not belong to the token's appId",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected",
           "sub_log": "https_relay.moqt.research.skyway.io_443/rust-rust.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-rust.log"
         },
         "rust → js-web": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error: SubscribeNamespace rejected: typeId=0x5",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected: Failed to establish a connection to https://relay.moqt.research.skyway.io/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001404us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_relay.moqt.research.skyway.io_443/rust-js-web.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-rust.log"
         },
         "rust → js-bun": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error: SubscribeNamespace rejected: typeId=0x5",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected: error: timed out waiting for data",
           "sub_log": "https_relay.moqt.research.skyway.io_443/rust-js-bun.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-rust.log"
         },
         "js-web → rust": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error err=unauthorized reason=namespace does not belong to the token's appId",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected",
           "sub_log": "https_relay.moqt.research.skyway.io_443/js-web-rust.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-js-web.log"
         },
         "js-web → js-web": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error: SubscribeNamespace rejected: typeId=0x5",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected: Failed to establish a connection to https://relay.moqt.research.skyway.io/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001393us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_relay.moqt.research.skyway.io_443/js-web-js-web.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-js-web.log"
         },
         "js-web → js-bun": {
           "status": "FAIL",
-          "pub_version": "moq-transport-18",
-          "sub_version": "moq-transport-18",
-          "reason": "connected, nothing subscribed: subscribe_namespace error: SubscribeNamespace rejected: typeId=0x5",
+          "pub_version": "",
+          "sub_version": "",
+          "reason": "not connected: error: timed out waiting for data",
           "sub_log": "https_relay.moqt.research.skyway.io_443/js-web-js-bun.log",
           "pub_log": "https_relay.moqt.research.skyway.io_443/pub-js-web.log"
         }

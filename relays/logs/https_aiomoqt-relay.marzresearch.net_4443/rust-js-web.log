@@ -3,17 +3,16 @@
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=1785893050173650041] bytes=[0x7:31B]
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=14137636825918400947] bytes=[0x7:32B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4255-11066.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4255-11066.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4255-11066.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4255-11066.hang track=catalog.json
-[page] received catalog hang smoke-rust-4255-11066.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4255-11066.hang track=0.avc3
-[page] join head: group=10373 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4255-11066.hang track=0.avc3
-[page] subscribe ok: id=4 broadcast=smoke-rust-4255-11066.hang track=0.avc3
-[page] join head: group=1014977 objects=793652
-[page] received catalog hang smoke-rust-4255-11066.hang {video: Object, sync: Object}
-decoded 33 frames from smoke-rust-4255-11066.hang (vite)
+[page] announced: broadcast=smoke-rust-4241-14571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4241-14571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4241-14571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4241-14571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4241-14571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4241-14571.hang track=0.avc3
+[page] join head: group=10335 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4241-14571.hang track=0.avc3
+[page] subscribe ok: id=4 broadcast=smoke-rust-4241-14571.hang track=0.avc3
+[page] join head: group=1017287 objects=316188
+decoded 15 frames from smoke-rust-4241-14571.hang (vite)
