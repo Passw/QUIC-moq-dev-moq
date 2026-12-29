@@ -4,11 +4,11 @@ Running interop tests...
   Relay:  ghcr.io/endel/quic-zig-moq-relay:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
   URL:    moqt://relay:4443
-time="2026-12-28T19:19:25Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-28T19:19:25Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-28T19:19:25Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-28T19:19:25Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-28T19:19:25Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-29T17:12:40Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-29T17:12:40Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-29T17:12:40Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-29T17:12:40Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-29T17:12:40Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-relay-1 Recreate 
  Container runner-upstream-relay-1 Recreated 
  Container runner-upstream-test-client-1 Recreate 
@@ -19,7 +19,7 @@ Attaching to relay-1, test-client-1
  Container runner-upstream-relay-1 Waiting 
 relay-1  | 
 relay-1  | === MoQ Relay (drafts 17, 18, 22; WebTransport + QUIC) ===
-relay-1  | Certificate SHA-256: 75d7eb97ba4a71f0477a7782faa59d9857c193e972731c6dc968a18a8707f286
+relay-1  | Certificate SHA-256: 05efee3dcb427b4c6d8dcd7746508e0394ffe205702a27bbedc7c6905c302280
 relay-1  | 
 relay-1  | Listening on https://0.0.0.0:4443
 relay-1  | Anyone may publish (--open)
@@ -40,13 +40,13 @@ relay-1        | [relay] client 0 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
 test-client-1  | ok 1 - setup-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 184
+test-client-1  |   duration_ms: 183
 test-client-1  |   ...
 relay-1        | [relay] client 0 gone
 relay-1        | [relay] client 0 connected (WT session 0, moqt-22)
+relay-1        | [relay] client 0 SETUP received
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
-relay-1        | [relay] client 0 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
 relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/interop/"
 relay-1        | [relay] namespace "moq-test/interop/" withdrawn by client 0
@@ -64,25 +64,25 @@ relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/interop/"
 relay-1        | [relay] namespace "moq-test/interop/" withdrawn by client 0
 test-client-1  | ok 3 - publish-namespace-done
 test-client-1  |   ---
-test-client-1  |   duration_ms: 706
+test-client-1  |   duration_ms: 707
 test-client-1  |   ...
 relay-1        | [relay] client 0 gone
 relay-1        | [relay] client 0 connected (WT session 0, moqt-22)
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
 relay-1        | [relay] client 0 SETUP received
-test-client-1  | https://relay:4443 connected via WebTransport
-test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
-test-client-1  | subscribe_namespace written: requestId=0
 relay-1        | [relay] client 1 connected (WT session 0, moqt-22)
+relay-1        | [relay] SUBSCRIBE_NAMESPACE client=0 prefix="moq-test/interop/subscribe-namespace-lifecycle/883ab9656c1407d3b7448ed9376ce817/"
 test-client-1  | https://relay:4443 connected via WebTransport
-relay-1        | [relay] SUBSCRIBE_NAMESPACE client=0 prefix="moq-test/interop/subscribe-namespace-lifecycle/e44905ec611723b3a17d6b35813afdb1/"
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace written: requestId=0
 relay-1        | [relay] client 1 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
-relay-1        | [relay] PUBLISH_NAMESPACE client=1 ns="moq-test/interop/subscribe-namespace-lifecycle/e44905ec611723b3a17d6b35813afdb1/"
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/e44905ec611723b3a17d6b35813afdb1 active=true
-relay-1        | [relay] namespace "moq-test/interop/subscribe-namespace-lifecycle/e44905ec611723b3a17d6b35813afdb1/" withdrawn by client 1
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/e44905ec611723b3a17d6b35813afdb1 active=false
+relay-1        | [relay] PUBLISH_NAMESPACE client=1 ns="moq-test/interop/subscribe-namespace-lifecycle/883ab9656c1407d3b7448ed9376ce817/"
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/883ab9656c1407d3b7448ed9376ce817 active=true
+relay-1        | [relay] namespace "moq-test/interop/subscribe-namespace-lifecycle/883ab9656c1407d3b7448ed9376ce817/" withdrawn by client 1
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/883ab9656c1407d3b7448ed9376ce817 active=false
 relay-1        | [relay] client 1 gone
 relay-1        | [relay] client 0 gone
 test-client-1  | ok 4 - subscribe-namespace-lifecycle
@@ -97,11 +97,11 @@ relay-1        | [relay] client 0 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
 test-client-1  | subscribe_namespace written: requestId=0
 relay-1        | [relay] SUBSCRIBE_NAMESPACE client=0 prefix="nonexistent/namespace/"
-relay-1        | [relay] client 0 gone
 test-client-1  | ok 5 - subscribe-error
 test-client-1  |   ---
 test-client-1  |   duration_ms: 308
 test-client-1  |   ...
+relay-1        | [relay] client 0 gone
 test-client-1  | subscribe_namespace error: connection error: closed (source=session)
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
 test-client-1  |   source: "session",
@@ -155,15 +155,15 @@ test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-tra
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
 relay-1        | [relay] SUBSCRIBE client=1 ns="moq-test/interop/" track="test-track"
 relay-1        | [relay] SUBSCRIBE → publisher client 0 ns="moq-test/interop/" track="test-track"
-relay-1        | [relay] SUBSCRIBE_OK ← publisher client 0 alias=1
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
+relay-1        | [relay] SUBSCRIBE_OK ← publisher client 0 alias=1
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
 relay-1        | [relay] namespace "moq-test/interop/" withdrawn by client 0
 relay-1        | [relay] client 0 gone
 relay-1        | [relay] PUBLISH_DONE → client 1 status=2 streams=0
 test-client-1  | ok 6 - announce-subscribe
 test-client-1  |   ---
-test-client-1  |   duration_ms: 338
+test-client-1  |   duration_ms: 336
 test-client-1  |   ...
 relay-1        | [relay] client 1 gone
 test-client-1  | announced: broadcast=moq-test/interop active=false
@@ -205,8 +205,8 @@ test-client-1  |   toString: [Function: toString],
 test-client-1  | }
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
-relay-1        | [relay] client 0 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
+relay-1        | [relay] client 0 SETUP received
 test-client-1  | subscribe_namespace written: requestId=0
 relay-1        | [relay] SUBSCRIBE_NAMESPACE client=0 prefix="moq-test/interop/"
 relay-1        | [relay] client 1 connected (WT session 0, moqt-22)
@@ -229,7 +229,7 @@ relay-1        | [relay] PUBLISH_DONE → client 0 status=2 streams=0
 relay-1        | [relay] client 0 gone
 test-client-1  | ok 7 - subscribe-before-announce
 test-client-1  |   ---
-test-client-1  |   duration_ms: 517
+test-client-1  |   duration_ms: 522
 test-client-1  |   ...
 test-client-1  | announced: broadcast=moq-test/interop active=false
 test-client-1  | publish done: broadcast=moq-test/interop track=test-track
@@ -272,23 +272,23 @@ test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
 relay-1        | [relay] client 0 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
-relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/"
+relay-1        | [relay] PUBLISH_NAMESPACE client=0 ns="moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/"
 relay-1        | [relay] client 1 connected (WT session 0, moqt-22)
 test-client-1  | https://relay:4443 connected via WebTransport
 test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
 relay-1        | [relay] client 1 SETUP received
 test-client-1  | peer SETUP options: vars=[] bytes=[0x7:18B]
-relay-1        | [relay] SUBSCRIBE_NAMESPACE client=1 prefix="moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/"
-relay-1        | [relay] → 1 NAMESPACE to client 1
 test-client-1  | subscribe_namespace written: requestId=0
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba active=true
-test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [relay] SUBSCRIBE client=1 ns="moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
-relay-1        | [relay] SUBSCRIBE → publisher client 0 ns="moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
-test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [relay] SUBSCRIBE_NAMESPACE client=1 prefix="moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/"
+relay-1        | [relay] → 1 NAMESPACE to client 1
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1 active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [relay] SUBSCRIBE client=1 ns="moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
+relay-1        | [relay] SUBSCRIBE → publisher client 0 ns="moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0/" track="track"
+test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 relay-1        | [relay] SUBSCRIBE_OK ← publisher client 0 alias=1
-test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 relay-1        | [relay] stream from client 0 → 1 subs (group=0)
 relay-1        | [relay] cached group 0 for track 0 (205 bytes)
 relay-1        | [relay] stream from client 0 → 1 subs (group=1)
@@ -296,19 +296,19 @@ relay-1        | [relay] cached group 1 for track 0 (205 bytes)
 relay-1        | [relay] stream from client 0 → 1 subs (group=2)
 relay-1        | [relay] cached group 2 for track 0 (205 bytes)
 relay-1        | [relay] stream from client 0 → 1 subs (group=3)
-test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 relay-1        | [relay] cached group 3 for track 0 (3 bytes)
+test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 relay-1        | [relay] PUBLISH_DONE → client 1 status=2 streams=4
-relay-1        | [relay] namespace "moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/" withdrawn by client 0
-test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [relay] client 0 gone
-relay-1        | [relay] client 1 gone
+relay-1        | [relay] namespace "moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/" withdrawn by client 0
+test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 test-client-1  | ok 8 - data-subgroup-basic
 test-client-1  |   ---
-test-client-1  |   duration_ms: 132
+test-client-1  |   duration_ms: 130
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   ...
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/89cb70b9e0ac4ed2783e31ea7265ceba active=false
+relay-1        | [relay] client 0 gone
+relay-1        | [relay] client 1 gone
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/b2736c625c33bd3b44adf3e670292ee1 active=false
 test-client-1  | subscribe_namespace error: connection error: closed (source=session)
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
 test-client-1  |   source: "session",
