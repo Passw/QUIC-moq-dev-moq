@@ -110,8 +110,8 @@
       "classification": "at",
       "mode": "docker-webtransport",
       "target": "moq-interop-relay:local",
-      "status": "pass",
-      "exit_code": 0,
+      "status": "fail",
+      "exit_code": 2,
       "negotiated_versions": []
     },
     {
@@ -700,5 +700,5 @@
     }
   ],
   "target_version": "draft-18",
-  "timestamp": "2026-12-29T16:58:58Z"
+  "timestamp": "2026-12-30T16:34:11Z"
 }
