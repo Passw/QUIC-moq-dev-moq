@@ -1,17 +1,17 @@
-[2m2026-12-29T17:04:18.852330Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939840 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-29T17:04:18.852444Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m5609561539556842
-[2m2026-12-29T17:04:18.855739Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-29T17:04:18.855757Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-29T17:04:18.856161Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m3cd4e31fae4ef757accbe385da1835d7
-[2m2026-12-29T17:04:18.856964Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://fb.mvfst.net:9448
-[2m2026-12-29T17:04:18.989048Z[0m [31mERROR[0m [2mrustls_platform_verifier::verification::others[0m[2m:[0m failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798563858 (UNIX), but certificate is not valid after 1798130728 (433130 seconds ago)
-[2m2026-12-29T17:04:18.989169Z[0m [33m WARN[0m [2mmoq_tokio::client[0m[2m:[0m QUIC connection failed [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798563858 (UNIX), but certificate is not valid after 1798130728 (433130 seconds ago)
-[2m2026-12-29T17:04:18.989196Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798563858 (UNIX), but certificate is not valid after 1798130728 (433130 seconds ago)
-Error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798563858 (UNIX), but certificate is not valid after 1798130728 (433130 seconds ago)
-[vost#0:0/libx264 @ 0x556a0ced6580] Error submitting a packet to the muxer: Broken pipe
+[2m2026-12-30T16:19:58.506338Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939840 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-30T16:19:58.506466Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7172436569840272
+[2m2026-12-30T16:19:58.511306Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-30T16:19:58.511333Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-30T16:19:58.511780Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m8c680b4d66fb9e8c15575be243577e0d
+[2m2026-12-30T16:19:58.514187Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://fb.mvfst.net:9448
+[2m2026-12-30T16:19:58.630719Z[0m [31mERROR[0m [2mrustls_platform_verifier::verification::others[0m[2m:[0m failed to verify TLS certificate: invalid peer certificate: certificate expired: verification time 1798647598 (UNIX), but certificate is not valid after 1798130728 (516870 seconds ago)
+[2m2026-12-30T16:19:58.630842Z[0m [33m WARN[0m [2mmoq_tokio::client[0m[2m:[0m QUIC connection failed [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798647598 (UNIX), but certificate is not valid after 1798130728 (516870 seconds ago)
+[2m2026-12-30T16:19:58.630871Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mthe cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798647598 (UNIX), but certificate is not valid after 1798130728 (516870 seconds ago)
+Error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798647598 (UNIX), but certificate is not valid after 1798130728 (516870 seconds ago)
+[vost#0:0/libx264 @ 0x563cf8c07580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/h264 @ 0x556a0ced6180] Error muxing a packet
-[out#0/h264 @ 0x556a0ced6180] Task finished with error code: -32 (Broken pipe)
-[out#0/h264 @ 0x556a0ced6180] Terminating thread with return code -32 (Broken pipe)
-[out#0/h264 @ 0x556a0ced6180] Error writing trailer: Broken pipe
-[out#0/h264 @ 0x556a0ced6180] Error closing file: Broken pipe
+[out#0/h264 @ 0x563cf8c07180] Error muxing a packet
+[out#0/h264 @ 0x563cf8c07180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x563cf8c07180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x563cf8c07180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x563cf8c07180] Error closing file: Broken pipe

@@ -5,14 +5,14 @@
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4049-3920.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4049-3920.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4049-3920.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4049-3920.hang track=catalog.json
-[page] received catalog hang smoke-rust-4049-3920.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4049-3920.hang track=0.avc3
-[page] join head: group=10326 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4049-3920.hang track=0.avc3
-[page] subscribe ok: id=4 broadcast=smoke-rust-4049-3920.hang track=0.avc3
-[page] join head: group=60342 objects=380579
-decoded 17 frames from smoke-rust-4049-3920.hang (vite)
+[page] announced: broadcast=smoke-rust-4360-21032.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4360-21032.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4360-21032.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4360-21032.hang track=catalog.json
+[page] received catalog hang smoke-rust-4360-21032.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4360-21032.hang track=0.avc3
+[page] join head: group=10346 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4360-21032.hang track=0.avc3
+[page] subscribe ok: id=4 broadcast=smoke-rust-4360-21032.hang track=0.avc3
+[page] join head: group=65006 objects=824968
+decoded 32 frames from smoke-rust-4360-21032.hang (vite)
