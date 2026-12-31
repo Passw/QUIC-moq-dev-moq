@@ -1,20 +1,20 @@
 https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-peer SETUP options: vars=[0x6=16, 0xa11c1c=13916965405093759433] bytes=[0x7:32B]
+peer SETUP options: vars=[0x6=16, 0xa11c1c=12486863222869458384] bytes=[0x7:33B]
 connected version=moq-transport-22
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-js-web-4360-8583.hang active=true
-subscribe start: id=2 broadcast=smoke-js-web-4360-8583.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-js-web-4360-8583.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-js-web-4360-8583.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-js-web-4360-8583.hang track=video
-join head: group=635 objects=1
-subscribe written: id=4 broadcast=smoke-js-web-4360-8583.hang track=video
-subscribe ok: id=4 broadcast=smoke-js-web-4360-8583.hang track=video
-received 7230 bytes from smoke-js-web-4360-8583.hang
-join head: group=681700 objects=99501
+announced: broadcast=smoke-js-web-4323-10691.hang active=true
+subscribe start: id=2 broadcast=smoke-js-web-4323-10691.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-js-web-4323-10691.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-js-web-4323-10691.hang track=catalog.json
+subscribe start: id=4 broadcast=smoke-js-web-4323-10691.hang track=video
+join head: group=429 objects=1
+subscribe written: id=4 broadcast=smoke-js-web-4323-10691.hang track=video
+subscribe ok: id=4 broadcast=smoke-js-web-4323-10691.hang track=video
+received 7036 bytes from smoke-js-web-4323-10691.hang
+join head: group=475000 objects=199801
 subscribe_namespace error: connection error: closed (source=session)
-announced: broadcast=smoke-js-web-4360-8583.hang active=false
+announced: broadcast=smoke-js-web-4323-10691.hang active=false
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -48,5 +48,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=2 broadcast=smoke-js-web-4360-8583.hang track=catalog.json error=remote error: 0
-subscribe error: id=4 broadcast=smoke-js-web-4360-8583.hang track=video error=remote error: 0
+subscribe error: id=4 broadcast=smoke-js-web-4323-10691.hang track=video error=remote error: 0
+subscribe error: id=2 broadcast=smoke-js-web-4323-10691.hang track=catalog.json error=remote error: 0

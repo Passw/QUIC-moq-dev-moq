@@ -1,11 +1,11 @@
-[2m2026-12-30T16:22:21.090379Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939840 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-30T16:22:21.090489Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m5003576647521421
-[2m2026-12-30T16:22:21.093728Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-30T16:22:21.093741Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-30T16:22:21.094111Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0ma72c3bca97738786753a3224f3a0ae28
-[2m2026-12-30T16:22:21.094179Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mmoqt://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443
-[2m2026-12-30T16:22:21.178908Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mquic
-[2m2026-12-30T16:22:21.178950Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mmoqt://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443 [3mtransport[0m[2m=[0mquic
-[2m2026-12-30T16:22:21.449037Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber::tracks[0m[2m:[0m request error RequestError { error_code: 3, reason_phrase: "", retry_interval: 0 }
-[2m2026-12-30T16:22:21.449277Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: not supported [3mpath[0m[2m=[0msmoke-rust-4360-15879.hang [3mformat[0m[2m=[0mHang
-[2m2026-12-30T16:22:51.088588Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mno error
+[2m2026-12-31T16:54:37.535133Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939430 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-31T16:54:37.535227Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m5063664034133211
+[2m2026-12-31T16:54:37.538204Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-31T16:54:37.538221Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-31T16:54:37.538492Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0md7056149391870cf2388f4b99e8e5ce0
+[2m2026-12-31T16:54:37.538519Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mmoqt://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443
+[2m2026-12-31T16:54:37.616531Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mquic
+[2m2026-12-31T16:54:37.616563Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mmoqt://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443 [3mtransport[0m[2m=[0mquic
+[2m2026-12-31T16:54:37.921313Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber::tracks[0m[2m:[0m request error RequestError { error_code: 3, reason_phrase: "", retry_interval: 0 }
+[2m2026-12-31T16:54:37.921981Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: not supported [3mpath[0m[2m=[0msmoke-rust-4323-7449.hang [3mformat[0m[2m=[0mHang
+[2m2026-12-31T16:55:07.533839Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mno error

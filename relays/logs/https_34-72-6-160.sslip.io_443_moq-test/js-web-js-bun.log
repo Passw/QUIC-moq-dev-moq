@@ -1,14 +1,14 @@
 https://34-72-6-160.sslip.io:443 connected via WebTransport
 https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-js-web-4360-24873.hang
+announced: prefix=smoke-js-web-4323-13149.hang
 announce: prefix=
-announced: broadcast=smoke-js-web-4360-24873.hang active=true identity=b66027c0be4acf621312763e1316ad3d
-subscribe start: id=0 broadcast=smoke-js-web-4360-24873.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4360-24873.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4360-24873.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4360-24873.hang track=video
-received 7230 bytes from smoke-js-web-4360-24873.hang
+announced: broadcast=smoke-js-web-4323-13149.hang active=true identity=22f723dab0f4a67f4d8cb714f3653ad7
+subscribe start: id=0 broadcast=smoke-js-web-4323-13149.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4323-13149.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4323-13149.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4323-13149.hang track=video
+received 7036 bytes from smoke-js-web-4323-13149.hang
 probe stream error WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -42,5 +42,5 @@ probe stream error WebTransportError {
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=1 broadcast=smoke-js-web-4360-24873.hang track=video error=remote error: 0
-subscribe error: id=0 broadcast=smoke-js-web-4360-24873.hang track=catalog.json error=remote error: 0
+subscribe error: id=1 broadcast=smoke-js-web-4323-13149.hang track=video error=remote error: 0
+subscribe error: id=0 broadcast=smoke-js-web-4323-13149.hang track=catalog.json error=remote error: 0
