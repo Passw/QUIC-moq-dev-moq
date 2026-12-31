@@ -110,8 +110,8 @@
       "classification": "at",
       "mode": "docker-webtransport",
       "target": "moq-interop-relay:local",
-      "status": "fail",
-      "exit_code": 2,
+      "status": "pass",
+      "exit_code": 0,
       "negotiated_versions": []
     },
     {
@@ -250,7 +250,9 @@
       "target": "moq-interop-relay:local",
       "status": "fail",
       "exit_code": 2,
-      "negotiated_versions": []
+      "negotiated_versions": [
+        "draft-22"
+      ]
     },
     {
       "client": "moqlivemock",
@@ -700,5 +702,5 @@
     }
   ],
   "target_version": "draft-18",
-  "timestamp": "2026-12-30T16:34:11Z"
+  "timestamp": "2026-12-31T16:41:24Z"
 }
