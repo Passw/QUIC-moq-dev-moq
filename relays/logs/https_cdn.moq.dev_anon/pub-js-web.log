@@ -1,30 +1,29 @@
-publishing smoke-js-web-4323-1784.hang (fake camera, vite) to https://cdn.moq.dev/anon
+publishing smoke-js-web-4047-15958.hang (fake camera, vite) to https://cdn.moq.dev/anon
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
 [page] audio encoder delay opus 48000 312 samples
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] announce: broadcast=smoke-js-web-4323-1784.hang active=true identity=bad1bcd3909e8163bd31dbd2d3da8f34
-[page] track info: broadcast=smoke-js-web-4323-1784.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4323-1784.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] track info: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] track info: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4323-1784.hang track=audio
-[page] publish cancelled: broadcast=smoke-js-web-4323-1784.hang track=video
-[page] publish cancelled: broadcast=smoke-js-web-4323-1784.hang track=audio
+[page] announce: broadcast=smoke-js-web-4047-15958.hang active=true identity=aca2ac82442276ddf15104266d60facf
+[page] track info: broadcast=smoke-js-web-4047-15958.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4047-15958.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] track info: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-15958.hang track=video
+[page] publish cancelled: broadcast=smoke-js-web-4047-15958.hang track=audio
+[page] publish error: broadcast=smoke-js-web-4047-15958.hang track=video error=The stream was aborted by the remote server

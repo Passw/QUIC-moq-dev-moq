@@ -3,10 +3,10 @@ https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-
 peer SETUP options: vars=[] bytes=[]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4323-25037.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4323-25037.hang track=catalog.json
-announced: broadcast=smoke-rust-4323-25037.hang active=false
-subscribe error: id=2 broadcast=smoke-rust-4323-25037.hang track=catalog.json error=broadcast identity retired
+announced: broadcast=smoke-rust-4047-17517.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4047-17517.hang track=catalog.json
+announced: broadcast=smoke-rust-4047-17517.hang active=false
+subscribe error: id=2 broadcast=smoke-rust-4047-17517.hang track=catalog.json error=broadcast identity retired
 error: track request catalog.json dropped before acceptance
 subscribe_namespace error: connection error: closed (source=session)
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
